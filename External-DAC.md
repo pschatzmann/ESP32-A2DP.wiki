@@ -9,9 +9,9 @@ This DAC is very easy to use: Just connect the 3 I2S pins and the power and ever
 
 DAC  |	ESP32
 -----|----------------
-BCK  |	BCK (GPIO14)
+BCK  |	BCK (GPIO26)
 DATA |	OUT (GPIO22)
-WS   |	WS (GPIO15)
+WS   |	WS (GPIO25)
 GND  |	GND
 GND  |	GND
 VDD  |	5V
@@ -46,8 +46,8 @@ VDD  |	5V
 GND  |	GND
 SD   |	OUT (GPIO22)
 L/R  |	GND
-WS   |	WS (GPIO15)
-SCK  |	BCK (GPIO14)
+WS   |	WS (GPIO25)
+SCK  |	BCK (GPIO26)
 FMT  |	GND
 XSMT |	3V (or another GPIO PIN which is set to high)
 
