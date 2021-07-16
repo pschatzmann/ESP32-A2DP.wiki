@@ -1,4 +1,3 @@
-# External DAC
 
 The best sound quality can be achieved with an external DAC. Here is a quick overview of what can be found:
 
