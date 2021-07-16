@@ -39,7 +39,7 @@ L/R  |	GND
 WS   |	WS (GPIO15)
 SCK  |	BCK (GPIO14)
 FMT  |	GND
-XSMT |	GPIO23
+XSMT |	3V (or another GPIO PIN which is set to high)
 
 - DEMP - De-emphasis control for 44.1kHz sampling rate(1): Off (Low) / On (High)
 - FLT - Filter select : Normal latency (Low) / Low latency (High)
