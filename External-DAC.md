@@ -7,6 +7,16 @@ The best sound quality can be achieved with an external DAC. Here is a quick ove
 
 This DAC is very easy to use: Just connect the 3 I2S pins and the power and everything works as expected, w/o changing the configuration!
 
+DAC  |	ESP32
+-----|----------------
+BCK  |	BCK (GPIO14)
+DATA |	OUT (GPIO22)
+WS   |	WS (GPIO15)
+GND  |	GND
+GND  |	GND
+VDD  |	5V
+
+
 ### Adafuit / UDA1334A Breakout Board
 ![](https://www.pschatzmann.ch/wp-content/uploads/2021/07/3678-00.jpeg)
 
