@@ -76,7 +76,7 @@ XSMT |	3V (or another GPIO PIN which is set to high)
 
 ### 32 bit DAC
 
-There are some DACs which only support 32 bit data! The logic has been extended so that you can indicate 32 bit in the i2s_config.
+There are some rare high end DACs which only support 32 bit data! The logic has been extended so that you can indicate 32 bit in the i2s_config.
 
 ```
     static const i2s_config_t i2s_config = {
