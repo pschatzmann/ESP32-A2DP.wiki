@@ -1,1 +1,1 @@
-External DACs
+[Extnernal DAC](https://github.com/pschatzmann/ESP32-A2DP/wiki/External-DAC)External DACs
