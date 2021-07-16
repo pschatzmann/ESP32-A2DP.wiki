@@ -1,5 +1,11 @@
 
-The best sound quality can be achieved with an external DAC. Here is a quick overview of the most popular breakout boards that can be found:
+The best sound quality can be achieved with an external DAC. Here is a quick overview of the most popular breakout boards that can be found. The framework uses the following default pins:
+will be sent to the following default I2S pins which need to be conected to an external DAC:
+
+- bck_io_num = 26
+- ws_io_num = 25
+- data_out_num = 22
+
 
 ### Pcm5102-Dac-Decoder
 
