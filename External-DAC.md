@@ -1,0 +1,50 @@
+# External DAC
+
+The best sound quality can be achieved with an external DAC. Here is a quick overview of what can be found:
+
+### Pcm5102-Dac-Decoder
+
+![](https://www.pschatzmann.ch/wp-content/uploads/2020/03/Pcm5102-Dac-Decoder-I2S-Player-Assembled-Board-32Bit-384K-Beyond-Es9023-Pcm1794-For-Raspberry-Pi.jpg)
+
+This DAC is very easy to use: Just connect the 3 I2S pins and the power and everything works as expected, w/o changing the configuration!
+
+### Adafuit / UDA1334A Breakout Board
+![](https://www.pschatzmann.ch/wp-content/uploads/2021/07/3678-00.jpeg)
+
+It seems that most DACs from Adafruit have a different byte order then what the ESP32 expects and therefore you need to indicate the communication format as I2S_COMM_FORMAT_I2S_LSB: 
+```
+    static const i2s_config_t i2s_config = {
+         .mode = (i2s_mode_t) (I2S_MODE_MASTER | I2S_MODE_TX),
+         .sample_rate = 41000,
+         .bits_per_sample = I2S_BITS_PER_SAMPLE_16BIT,
+         .channel_format = I2S_CHANNEL_FMT_RIGHT_LEFT,
+         .communication_format = (i2s_comm_format_t) (I2S_COMM_FORMAT_I2S | I2S_COMM_FORMAT_I2S_LSB),
+         .intr_alloc_flags = 0, // default interrupt priority
+         .dma_buf_count = 8,
+         .dma_buf_len = 64,
+         .use_apll = false
+    };
+    a2dp_sink.set_i2s_config(i2s_config);
+```
+
+
+
+### 32 bit DAC
+
+There are some DACs which only support 32 bit data! The logic has been extended so that you can indicate 32 bit in the i2s_config.
+
+```
+    static const i2s_config_t i2s_config = {
+        .mode = (i2s_mode_t) (I2S_MODE_MASTER | I2S_MODE_TX),
+        .sample_rate = 44100, // corrected by info from bluetooth
+        .bits_per_sample = (i2s_bits_per_sample_t) 32, /* the DAC module will only take the 8bits from MSB */
+        .channel_format = I2S_CHANNEL_FMT_RIGHT_LEFT,
+        .communication_format = I2S_COMM_FORMAT_I2S_MSB,
+        .intr_alloc_flags = 0, // default interrupt priority
+        .dma_buf_count = 8,
+        .dma_buf_len = 64,
+        .use_apll = false
+    };
+
+    a2dp_sink.set_i2s_config(i2s_config);
+```
