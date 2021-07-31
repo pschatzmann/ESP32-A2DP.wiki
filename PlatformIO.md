@@ -32,7 +32,7 @@ void loop() {
 }
 ```
 
-The file name  does not matter but is should have a __cpp__ or __ino__ extension - you could use e.g. simple.ino or main.cpp. You could take e.g. any sketch from the samples directory.
+The file name  does not matter but is should have a __cpp__ or __ino__ extension - you could use e.g. simple.ino or main.cpp. You could also take e.g. any sketch from the samples directory.
 
 4. Compile the project
 
