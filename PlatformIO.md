@@ -36,7 +36,7 @@ The file name  does not matter but is should have a cpp or ino extension - you c
 
 4. Compile the project
 
-This step also automatically installs the ESP32-A2DP project into __.pio/libdeps/esp32dev/ESP32-A2DP/__
+This step also automatically installs the ESP32-A2DP project into the __.pio/libdeps/esp32dev/ESP32-A2DP/__ directory.
 
 5. Upload the binary
 
