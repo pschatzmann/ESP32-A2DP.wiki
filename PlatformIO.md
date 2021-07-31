@@ -33,9 +33,9 @@ void loop() {
 
 The file name  does not matter - you could use e.g. simple.ino or main.cpp. You could take e.g. any sketch from the samples directory.
 
-3. Compile the project
+4. Compile the project
 
-4. Upload the binary
+5. Upload the binary
 
 6. Open a new Platformio Terminal
 
