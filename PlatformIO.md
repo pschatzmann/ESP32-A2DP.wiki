@@ -2,7 +2,7 @@ The library has been developed to be used in Arduino, but it can also be used ea
 
 1. Create a new PlatformIO Project.
 
-2. Update the platformio.ini in the root of the project:
+2. Update the platformio.ini file in the root of the project:
 
 ```
 [platformio]
