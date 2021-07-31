@@ -76,6 +76,7 @@ entry 0x400806a8
 
 7. Make adjustments
 - You can extend the sketch with your own logic
+- You could replace the sketch with any other example that can be found in __.pio/libdeps/esp32dev/ESP32-A2DP/examples__
 - After you confirmed that everything is working you should consider to lower the lower the debug level in platformio.ini
 
 ### Final Comments
