@@ -37,7 +37,7 @@ The file name  does not matter - you could use e.g. simple.ino or main.cpp. You 
 
 5. Upload the binary
 
-6. Open a new Platformio Terminal. You should see the following log messages:
+6. Open a new Platformio Terminal and confirm that you get log messages:
 
 ```
 rst:0x1 (POWERON_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
