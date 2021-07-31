@@ -17,7 +17,7 @@ lib_deps = https://github.com/pschatzmann/ESP32-A2DP
 build_flags = -DCORE_DEBUG_LEVEL=5
 monitor_speed = 115200
 ```
-3. Add a sketch into the __src directory__ e.g.
+3. Add your desired Arduino sketch into the __src directory__ e.g.
 ```
 #include "BluetoothA2DPSink.h"
 
