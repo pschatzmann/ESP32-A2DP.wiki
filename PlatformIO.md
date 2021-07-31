@@ -45,6 +45,9 @@ You should see some log messages.
 - You can extend the sketch with your own logic
 - After you confirmed that everything is working you should consider to lower the lower the debug level in platformio.ini
 
+### Final Comments
+I was using the lib_deps functionality. As an alternative you could remove the ```lib_deps = https://github.com/pschatzmann/ESP32-A2DP``` and do a git clone ```https://github.com/pschatzmann/ESP32-A2DP``` into the __lib folder__ 
+
 
 
  
