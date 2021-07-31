@@ -24,6 +24,7 @@ monitor_speed = 115200
 BluetoothA2DPSink a2dp_sink;
 
 void setup() {
+  Serial.begin(115200);
   a2dp_sink.start("MyMusic");  
 }
 
