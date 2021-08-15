@@ -1,4 +1,4 @@
-The [ESP-A2DP library](https://github.com/pschatzmann/ESP32-A2DP) can be used as component with the [Expressive IDF framework](https://docs.espressif.com/projects/esp-idf/en/latest/esp32/get-started/index.html). I assume you have the IDF framwork already installed and sourced.
+This project can be used as component with the [Expressive IDF framework](https://docs.espressif.com/projects/esp-idf/en/latest/esp32/get-started/index.html). I assume you have the IDF framwork already installed and sourced.
 
 Here is a quick summary on how to set up a new project using the ESP32-A2DP
 
