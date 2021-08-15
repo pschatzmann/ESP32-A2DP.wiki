@@ -66,7 +66,7 @@ extern "C" void app_main(void){
 
 ```
 
-- Correct the CMakeLists.txt in main to contain the following line
+- Correct the CMakeLists.txt in main to consist of the following line - we need to change the .c to .cpp!
 ```
 idf_component_register(SRCS "esp32-a2dp.cpp" INCLUDE_DIRS ".")
 
