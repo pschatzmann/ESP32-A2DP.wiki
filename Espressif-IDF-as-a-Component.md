@@ -1,6 +1,6 @@
-This project can be used as component with the [Espressive IDF framework](https://docs.espressif.com/projects/esp-idf/en/latest/esp32/get-started/index.html). This has the advantage that you can use all the features with all the latest corrections that Expressive has made available.
+This project can be used as component with the [Espressif IDF framework](https://docs.espressif.com/projects/esp-idf/en/latest/esp32/get-started/index.html). This has the advantage that you can use all the features with all the latest corrections that Expressive has made available.
 
-I assume you have the IDF framwork already installed and sourced.
+I assume you have the IDF framework already installed and sourced.
 
 Here is a quick summary on how to set up a new project using the ESP32-A2DP
 
