@@ -107,3 +107,5 @@ Example:
 idf.py -p /dev/ttyUSB0 monitor
 
 ```
+
+This [example can also be found on Github](https://github.com/pschatzmann/idf-example-a2dp.git)
