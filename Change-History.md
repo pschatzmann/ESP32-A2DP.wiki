@@ -1,6 +1,6 @@
 
 Main
-
+- Support for IDF
 - add volume control - thanks to [tv4you2016](https://github.com/tv4you2016)
 - add set volume control (set_volume(uint8_t volume);)- thanks to [tv4you2016](https://github.com/tv4you2016)
 - add get volume control (get_volume()) - thanks to [tv4you2016](https://github.com/tv4you2016)
