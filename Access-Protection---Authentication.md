@@ -44,6 +44,6 @@ void loop() {
 a2dp_sink.set_discoverability(ESP_BT_NON_DISCOVERABLE);
 ```
 
-
+Please let me know if you managed to find some better way...
 
 
