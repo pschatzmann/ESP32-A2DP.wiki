@@ -1,10 +1,10 @@
 
 Main
-- Support for IDF
+- Support for IDF (as component)
 - add volume control - thanks to [tv4you2016](https://github.com/tv4you2016)
 - add set volume control (set_volume(uint8_t volume);)- thanks to [tv4you2016](https://github.com/tv4you2016)
 - add get volume control (get_volume()) - thanks to [tv4you2016](https://github.com/tv4you2016)
-- Additional functionality for latest IDF release (Not available for Arduino)
+- Additional functionality for Arduino ESP32 2.0.0 (IDF release 4.4)
   - add callback bt_volumechange - thanks to [tv4you2016](https://github.com/tv4you2016)
   - fix I2S_COMM_FORMAT_I2S_MSB - thanks to [tv4you2016](https://github.com/tv4you2016)
   - setPinCode (int passkey) - thanks to [tv4you2016](https://github.com/tv4you2016)
