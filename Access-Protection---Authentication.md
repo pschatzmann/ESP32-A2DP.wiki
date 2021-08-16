@@ -24,6 +24,7 @@ void loop() {
 BluetoothA2DPSink a2dp_sink;
 
 bool check(esp_bd_addr_t adr){
+  // this will prevent all connections
   return false;
 }
 
@@ -39,5 +40,10 @@ void loop() {
 ```
  
 - You can call the method set_discoverability() to prevent that the device can be discovered. This function is however only available with ESP Arduino 2.0.0
+```
+a2dp_sink.set_discoverability(ESP_BT_NON_DISCOVERABLE);
+```
+
+
 
 
