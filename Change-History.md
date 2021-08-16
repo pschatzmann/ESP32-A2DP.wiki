@@ -1,8 +1,8 @@
 
 Main
 - Support for ESP32 Arduino 2.0.0 RC1 based on ESP-IDF 4.4
-- Authentication methods: set_address_validator(), activate_pin_code(), confirm_pin_code() 
 - Support for IDF (as component)
+- Authentication methods: set_address_validator(), activate_pin_code(), confirm_pin_code() 
 - add volume control - thanks to [tv4you2016](https://github.com/tv4you2016)
 - add set volume control (set_volume(uint8_t volume);)- thanks to [tv4you2016](https://github.com/tv4you2016)
 - add get volume control (get_volume()) - thanks to [tv4you2016](https://github.com/tv4you2016)
