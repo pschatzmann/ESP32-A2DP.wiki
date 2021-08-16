@@ -29,7 +29,6 @@ bool check(esp_bd_addr_t adr){
 }
 
 void setup() {
-  a2dp_sink.activate_pin_code(false);
   a2dp_sink.set_address_validator(check);
   a2dp_sink.start("MyMusic", false);  
 }
