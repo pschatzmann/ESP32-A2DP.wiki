@@ -1,4 +1,4 @@
-I would have really liked to provide some password protection, but somehow this does not fit with what's possible in Bluetooth. Here is a list of what you can do to protect your device somehow:
+I would have really liked to provide some password protection where the user would need to enter a password on the mobile phone, but somehow this does not fit with what's possible in Bluetooth. Here is a list of what you can do to protect your device somehow:
 - You can activate __Bluetooth Authentication__ by calling activate_pin_code(true). This forces the Mobile Phone to generate a pin code and send it to the ESP32. You need to confirm the password by calling confirm_pin_code(). You might want to provide a button to trigger this functionality.
 
 ```
