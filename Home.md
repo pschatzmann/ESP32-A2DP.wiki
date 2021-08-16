@@ -1,4 +1,5 @@
 - [Using an extneral DAC](https://github.com/pschatzmann/ESP32-A2DP/wiki/External-DAC)
 - [Working with PlatformIO](https://github.com/pschatzmann/ESP32-A2DP/wiki/PlatformIO)
 - [Expressive IDF as a Component](https://github.com/pschatzmann/ESP32-A2DP/wiki/Expressive-IDF-as-a-Component)
+- [Access Protection/Authentication](https://github.com/pschatzmann/ESP32-A2DP/wiki/Access-Protection---Authentication)
 - [Change History](https://github.com/pschatzmann/ESP32-A2DP/wiki/Change-History)
