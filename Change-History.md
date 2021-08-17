@@ -1,5 +1,5 @@
 
-Main
+V1.4.0
 - Support for ESP32 Arduino 2.0.0 RC1 based on ESP-IDF 4.4
 - Support for IDF (as component)
 - Authentication methods: set_address_validator(), activate_pin_code(), confirm_pin_code() 
