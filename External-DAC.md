@@ -76,7 +76,7 @@ XSMT |	3V (or another GPIO PIN which is set to high)
 
 ![](https://www.pschatzmann.ch/wp-content/uploads/2021/08/PCM5102DAC.jpeg)
 
-This is an often seen module on amazon and bangood 
+This is an often seen module on Amazon, Bangood ... 
 
 DAC   |  ESP32
 ------|------------
@@ -88,7 +88,7 @@ GND   |   GND
 VIN   |   3.3
 
 
-### 32 bit DAC
+### Any 32 bit DAC
 
 There are some rare high end DACs which only support 32 bit data! The logic has been extended so that you can indicate 32 bit in the i2s_config.
 
