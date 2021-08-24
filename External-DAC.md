@@ -72,7 +72,7 @@ XSMT |	3V (or another GPIO PIN which is set to high)
 - FMT - Audio format selection : I2S (Low) / Left justified (High)
 - XSMT - Soft mute control(1): Soft mute (Low) / soft un-mute (High)
 
-### 5102 Module
+### PCM5102 DAC
 
 ![](https://www.pschatzmann.ch/wp-content/uploads/2021/08/PCM5102DAC.jpeg)
 
