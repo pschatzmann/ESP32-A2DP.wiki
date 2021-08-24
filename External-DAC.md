@@ -76,7 +76,7 @@ XSMT |	3V (or another GPIO PIN which is set to high)
 
 ![](https://www.pschatzmann.ch/wp-content/uploads/2021/08/PCM5102DAC.jpeg)
 
-This is an often seen module on Amazon, Bangood ... 
+This is an often seen module on Amazon, Bangood ... that is quite easy to use.
 
 DAC   |  ESP32
 ------|------------
