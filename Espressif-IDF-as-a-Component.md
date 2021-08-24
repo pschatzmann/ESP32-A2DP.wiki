@@ -34,7 +34,7 @@ cd components
 git clone https://github.com/pschatzmann/ESP32-A2DP.git
 ```
 
-- Define your main program component if the main project directory
+- Define your main program component in the main project directory
 
 First we need to convert the generated esp32-a2dp.c into a cpp file
 ```
