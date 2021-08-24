@@ -72,6 +72,19 @@ XSMT |	3V (or another GPIO PIN which is set to high)
 - FMT - Audio format selection : I2S (Low) / Left justified (High)
 - XSMT - Soft mute control(1): Soft mute (Low) / soft un-mute (High)
 
+### 5102 Module
+
+![](https://imgur.com/a/dYbwuUO)
+
+DAC   |  ESP32
+------|------------
+SCK   |   GND
+BCK   |   26
+DIN   |   22
+LCK   |   25
+GND   |   GND
+VIN   |   3.3
+
 
 ### 32 bit DAC
 
