@@ -9,7 +9,8 @@ I have added the following AVRC commmands, that you can use to 'control' your A2
 
 ## Support for AVRC Commands starting from Release 2.0.0
 
-The Arduino ESP32 Release 2.0.0 is providing the ESP IDF 4.4 and therfore we have now access to the latest AVRC functionality. 
+The Arduino ESP32 Release 2.0.0 is providing the ESP IDF 4.4 and therfore we have now access to the latest AVRC functionality. This has not been officially released yet and is only available as release candatate if you add the development url https://raw.githubusercontent.com/espressif/arduino-esp32/gh-pages/package_esp32_dev_index.json to your Board Manager URLs.
+
 - set_volume()
 - get_volume()
 
