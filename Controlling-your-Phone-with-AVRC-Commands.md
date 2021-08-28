@@ -9,7 +9,7 @@ I have added the following AVRC commmands, that you can use to 'control' your A2
 
 The following commands are not using AVRC because it is not available in the corresponding IDF release:
 
-- set_volume()
+- set_volume(int volume)
 - get_volume()
 
 
