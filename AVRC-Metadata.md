@@ -22,6 +22,6 @@ Then the following commands are based on AVRC functionality:
 - set_volume()
 - get_volume()
 
-You can change the volume both from the ESP32 and from the Mobile Phone and the changes are dynamically update on both devices. Please note that this is __only working if the phone supports volume change notification__. Mostly older Android Devices do not support this!
+You can change the volume both from the ESP32 __and__ from the Mobile Phone and the changes are dynamically updated on both devices. Please note that this is __only working if the phone supports volume change notification__. Mostly older Android Devices do not support this!
 
 If the phone does not support any volume change notification, the volume managed by the phone and the volume managed by the ESP32 are independent of each other and behave like in release 1.0.6 !
