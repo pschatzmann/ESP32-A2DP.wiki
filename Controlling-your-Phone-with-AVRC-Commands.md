@@ -1,4 +1,4 @@
-## Support for AVRC Commands starting from Release 1.0.6
+## Support for AVRC Commands starting from ESP32 Release 1.0.6
 I have added the following AVRC commmands, that you can use to 'control' your A2DP Source (Mobile Phone):
 
 - play();
@@ -13,7 +13,7 @@ The following commands are not using AVRC because it is not available in the cor
 - get_volume()
 
 
-## Support for AVRC Commands starting from Release 2.0.0
+## Support for AVRC Commands starting from ESP32 Release 2.0.0
 
 The Arduino ESP32 Release 2.0.0 is providing the ESP IDF 4.4 and therefore we have now access to the latest AVRC functionality. However this has not been officially released yet and is therefor only available if you add the development url https://raw.githubusercontent.com/espressif/arduino-esp32/gh-pages/package_esp32_dev_index.json to your Board Manager URLs.
 
