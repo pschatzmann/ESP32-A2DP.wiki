@@ -1,5 +1,5 @@
 ## Support for AVRC Commands starting from Release 1.0.6
-I have added the following AVRC commmands, that you can use to 'control' your A2DP Source:
+I have added the following AVRC commmands, that you can use to 'control' your A2DP Source (Mobile Phone):
 
 - play();
 - pause();
