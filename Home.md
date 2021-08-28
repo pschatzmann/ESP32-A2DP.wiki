@@ -2,4 +2,5 @@
 - [Working with PlatformIO](https://github.com/pschatzmann/ESP32-A2DP/wiki/PlatformIO)
 - [Expressive IDF as a Component](https://github.com/pschatzmann/ESP32-A2DP/wiki/Espressif-IDF-as-a-Component)
 - [Access Protection/Authentication](https://github.com/pschatzmann/ESP32-A2DP/wiki/Access-Protection---Authentication)
+- [Controlling your Phone with AVRC commands](https://github.com/pschatzmann/ESP32-A2DP/wiki/AVRC-Metadata)
 - [Change History](https://github.com/pschatzmann/ESP32-A2DP/wiki/Change-History)
