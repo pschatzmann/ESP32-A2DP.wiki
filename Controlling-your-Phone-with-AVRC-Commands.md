@@ -12,6 +12,7 @@ The following commands are not using AVRC because it is not available in the cor
 - set_volume(int volume)
 - get_volume()
 
+Please note however that a volume change on the phone is indeed changing the volume of the signal played: It is just not visible via an API.
 
 ## Support for AVRC Commands starting from ESP32 Release 2.0.0
 
