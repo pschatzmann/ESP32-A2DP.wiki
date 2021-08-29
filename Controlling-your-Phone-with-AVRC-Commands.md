@@ -28,6 +28,7 @@ You can change the volume both from the ESP32 __and__ from the Mobile Phone and 
 If the phone does not support any volume change notification, the volume managed by the phone and the volume managed by the ESP32 are independent of each other and behave like in release 1.0.6 !
 
 ### Testing if your Phone supports volume change notification
+- Go to the Board Manager and double check that you use ESP32 Release 2.0.0-rc2
 - Set the log level to Verbose
 - Deploy your sketch
 - Change the Volume on your phone: If you see that events are triggered in the log your Phone supports event notification.
