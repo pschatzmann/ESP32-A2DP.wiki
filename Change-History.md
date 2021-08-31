@@ -1,3 +1,6 @@
+main
+- fix broken metadata in esp 1.0.6
+- privide set_channels (i2s_channel_t channels) to the BluetoothA2DPSink
 
 V1.4.0
 - Support for ESP32 Arduino 2.0.0 RC1 based on ESP-IDF 4.4
