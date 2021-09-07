@@ -57,7 +57,7 @@ I was struggling quite a big to have this one working, because it needs some add
 
 DAC  |	ESP32
 -----|----------------
-VDD  |	5V
+VCC  |	5V
 GND  |	GND
 DIN  |	OUT (GPIO22)
 L/R  |	GND
