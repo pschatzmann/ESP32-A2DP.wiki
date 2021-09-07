@@ -59,9 +59,9 @@ DAC  |	ESP32
 -----|----------------
 VCC  |	5V
 GND  |	GND
+BCK  |	BCK (GPIO26)
 DIN  |	OUT (GPIO22)
 LCK  |	WS (GPIO25)
-BCK  |	BCK (GPIO26)
 FMT  |	GND
 XMT  |	3V (or another GPIO PIN which is set to high)
 
