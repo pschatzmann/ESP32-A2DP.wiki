@@ -16,7 +16,7 @@ DAC  |	ESP32
 -----|----------------
 BCK  |	BCK (GPIO26)
 DATA |	OUT (GPIO22)
-WS   |	WS (GPIO25)
+LRCK |	WS (GPIO25)
 GND  |	GND
 GND  |	GND
 VCC  |	5V
