@@ -80,9 +80,9 @@ This is an often seen module on Amazon, Bangood ... that is quite easy to use.
 DAC   |  ESP32
 ------|------------
 SCK   |   GND
-BCK   |   26
-DIN   |   22
-LCK   |   25
+BCK   |   BCK (GPIO26)
+DIN   |   OUT (GPIO22)
+LCK   |   WS (GPIO25)
 GND   |   GND
 VIN   |   3.3
 
