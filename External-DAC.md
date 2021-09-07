@@ -19,7 +19,7 @@ DATA |	OUT (GPIO22)
 WS   |	WS (GPIO25)
 GND  |	GND
 GND  |	GND
-VDD  |	5V
+VCC  |	5V
 
 
 ### Adafuit / UDA1334A Breakout Board
