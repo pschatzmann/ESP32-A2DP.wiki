@@ -63,7 +63,7 @@ DIN  |	OUT (GPIO22)
 LCK  |	WS (GPIO25)
 BCK  |	BCK (GPIO26)
 FMT  |	GND
-XST  |	3V (or another GPIO PIN which is set to high)
+XMT  |	3V (or another GPIO PIN which is set to high)
 
 - DMP - De-emphasis control for 44.1kHz sampling rate(1): Off (Low) / On (High)
 - FLT - Filter select : Normal latency (Low) / Low latency (High)
