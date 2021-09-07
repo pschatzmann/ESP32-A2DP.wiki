@@ -60,17 +60,17 @@ DAC  |	ESP32
 VCC  |	5V
 GND  |	GND
 DIN  |	OUT (GPIO22)
-L/R  |	GND
+FMT  |  GND
 LCK  |	WS (GPIO25)
 BCK  |	BCK (GPIO26)
 FMT  |	GND
-XSMT |	3V (or another GPIO PIN which is set to high)
+XST |	3V (or another GPIO PIN which is set to high)
 
 - DEP - De-emphasis control for 44.1kHz sampling rate(1): Off (Low) / On (High)
 - FLT - Filter select : Normal latency (Low) / Low latency (High)
 - SCK - System clock input (probably SCL on your board).
 - FMT - Audio format selection : I2S (Low) / Left justified (High)
-- XSMT - Soft mute control(1): Soft mute (Low) / soft un-mute (High)
+- XMT - Soft mute control(1): Soft mute (Low) / soft un-mute (High)
 
 ### PCM5102 DAC
 
