@@ -102,7 +102,8 @@ There are some rare high end DACs which only support 32 bit data! The logic has 
         .intr_alloc_flags = 0, // default interrupt priority
         .dma_buf_count = 8,
         .dma_buf_len = 64,
-        .use_apll = false
+        .use_apll = false,
+        .tx_desc_auto_clear = true // avoiding noise in case of data unavailability
     };
 
     a2dp_sink.set_i2s_config(i2s_config);
