@@ -1,5 +1,6 @@
 main
 - improved volume control
+- correction to Support for ESP32 Arduino 2.0.0 based on ESP-IDF 4.4
 - fix broken metadata in esp 1.0.6
 - privide set_channels (i2s_channel_t channels) to the BluetoothA2DPSink
 
