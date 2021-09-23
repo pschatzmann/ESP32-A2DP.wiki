@@ -1,4 +1,5 @@
 main
+- improved volume control
 - fix broken metadata in esp 1.0.6
 - privide set_channels (i2s_channel_t channels) to the BluetoothA2DPSink
 
