@@ -1,4 +1,6 @@
 main
+- example for data callback
+- fix broken analog output
 - improved volume control
 - correction to Support for ESP32 Arduino 2.0.0 based on ESP-IDF 4.4
 - fix broken metadata in esp 1.0.6
