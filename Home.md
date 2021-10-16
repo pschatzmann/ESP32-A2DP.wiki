@@ -3,5 +3,5 @@
 - [Expressive IDF as a Component](https://github.com/pschatzmann/ESP32-A2DP/wiki/Espressif-IDF-as-a-Component)
 - [Access Protection/Authentication](https://github.com/pschatzmann/ESP32-A2DP/wiki/Access-Protection---Authentication)
 - [Controlling your Phone with AVRC commands](https://github.com/pschatzmann/ESP32-A2DP/wiki/Controlling-your-Phone-with-AVRC-Commands)
-- [Support for esp32-s3?](https://github.com/pschatzmann/ESP32-A2DP/wiki/Support-for-esp32-s3%3F)
+- [Support for esp32-c3?](https://github.com/pschatzmann/ESP32-A2DP/wiki/Support-for-esp32-c3%3F)
 - [Change History](https://github.com/pschatzmann/ESP32-A2DP/wiki/Change-History)
