@@ -3,7 +3,7 @@ main
 - corrected broken example to internal DAC 
 - corrected div compile warnings and errors in IDF
 - added example for data callback
-- improved volume control (thanks to [rbuehlma](https://github.com/rbuehlma)
+- improved volume control (thanks to [rbuehlma](https://github.com/rbuehlma))
 - correction to Support for ESP32 Arduino 2.0.0 based on ESP-IDF 4.4
 - fix broken metadata in esp 1.0.6
 - provide set_channels (i2s_channel_t channels) to the BluetoothA2DPSink
