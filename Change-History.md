@@ -1,3 +1,8 @@
+V1.5.0
+- Change method names in A2DPSource to use snake_case.
+- Make internal callback methods protected in A2DPSource
+- Update documentation
+
 V1.4.1
 - added set_sample_rate_callback() method
 - corrected broken example to internal DAC 
