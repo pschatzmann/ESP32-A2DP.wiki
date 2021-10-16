@@ -1,4 +1,4 @@
-main
+V1.4.1
 - added set_sample_rate_callback() method
 - corrected broken example to internal DAC 
 - corrected div compile warnings and errors in IDF
