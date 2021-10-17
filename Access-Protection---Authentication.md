@@ -4,10 +4,6 @@ I would have really liked to provide some password protection where the user wou
 ```
 BluetoothA2DPSink a2dp_sink;
 
-bool check(esp_bd_addr_t adr){
-  return false;
-}
-
 void setup() {
   a2dp_sink.activate_pin_code(true);
   a2dp_sink.start("MyMusic", false);  
