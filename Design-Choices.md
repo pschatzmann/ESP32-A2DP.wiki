@@ -1,0 +1,7 @@
+
+
+- The current code is purely dependent on the __ESP-IDF__ framework (which is also provided by the Arduino ESP32 core). 
+There are no other dependencies and this includes the Arduino API!
+- All __state__ is managed with __class variables__ and there should not be any need for any global variables.
+- The A2DP Sink and the A2DP Source are provided as C++ classes and all methods have been defined as virtual. So if you have some specific requirements that can not be resolved by using callbacks you can easily create your own Subclass and overwrite the method that you want to change or extend.
+- If you extend the functionality please share your work with the community by __submitting a pull request__.
