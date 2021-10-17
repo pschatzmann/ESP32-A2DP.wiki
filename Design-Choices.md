@@ -4,5 +4,5 @@
 There are no other dependencies and this includes the Arduino API!
 - All __state__ is managed with __class variables__ and there should not be any need for any global variables.
 - The method names are using the [snake_case convention](https://en.wikipedia.org/wiki/Snake_case).
-- The A2DP Sink and the A2DP Source are provided as C++ classes and all methods have been defined as virtual. So if you have some specific requirements that can not be resolved by using callbacks you can easily create your own Subclass and overwrite the method that you want to change or extend.
+- The A2DP Sink and the A2DP Source are provided as C++ classes and all methods have been defined as virtual. So if you have some project specific requirements that can not be resolved by using callbacks you can easily create your own Subclass and overwrite the method that you want to change or extend and there is no need to change basic code.
 - If you extend the functionality please share your work with the community by __submitting a pull request__.
