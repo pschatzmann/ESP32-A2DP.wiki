@@ -2,7 +2,7 @@ Main
 - Improved volume control (thanks to [elehobica](https://github.com/elehobica))
 - Improved 32 bit example (thanks to [elehobica](https://github.com/elehobica))
 - Implementation of VolumeControl class
-- confirm_pin_code() was broken. It's working again. 
+- confirm_pin_code() was broken. It's working again and we provide an example
 - Provide the set_avrc_metadata_attribut_mask to fine tune the meta_data
 - Callbacks for audio state and connection state changes
 V1.5.0
