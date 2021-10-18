@@ -20,4 +20,4 @@ void loop() {
 }
 ```
 
-Not happy with the provided functionality? You can easily provide your own implementation by just subclassing the VolumeControl class!
+Not happy with the provided functionality? Do you want to build a __left and right balance control__? You can easily provide your own implementation by just subclassing the VolumeControl class!
