@@ -1,4 +1,4 @@
-The BluetoothA2DPSink provides the possibility to set the volume by calling the setVolume method. This is also used for adjusting the volume [via AVRC](https://github.com/pschatzmann/ESP32-A2DP/wiki/Controlling-your-Phone-with-AVRC-Commands).
+The [BluetoothA2DPSink class](https://pschatzmann.github.io/ESP32-A2DP/html/class_bluetooth_a2_d_p_sink.html#set_volume) provides the possibility to set the volume by calling the setVolume method. This is also used for adjusting the volume [via AVRC](https://github.com/pschatzmann/ESP32-A2DP/wiki/Controlling-your-Phone-with-AVRC-Commands).
 
 We provide different implementations of the [VolumeControl](https://pschatzmann.github.io/ESP32-A2DP/html/class_volume_control.html) which have different properties:
 
