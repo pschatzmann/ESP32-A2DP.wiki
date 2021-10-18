@@ -1,3 +1,10 @@
+Main
+- Improved volume control (thanks to [elehobica](https://github.com/elehobica))
+- Improved 32 bit example (thanks to [elehobica](https://github.com/elehobica))
+- Implementation of VolumeControl class
+- confirm_pin_code() was broken. It's working again. 
+- Provide the set_avrc_metadata_attribut_mask to fine tune the meta_data
+- Callbacks for audio state and connection state changes
 V1.5.0
 - Change method names in A2DPSource to use snake_case.
 - Make internal callback methods protected in A2DPSource
