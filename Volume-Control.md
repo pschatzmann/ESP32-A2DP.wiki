@@ -19,3 +19,5 @@ void setup() {
 void loop() {
 }
 ```
+
+Not happy with the provided functionality? You can easily provide your own implementation by just subclassing the VolumeControl class!
