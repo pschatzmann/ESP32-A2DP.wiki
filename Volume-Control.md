@@ -18,6 +18,9 @@ void setup() {
 
 void loop() {
 }
+
+If you already have an Audio Pot, I suggest to use the [LinearVolumeControl](https://pschatzmann.github.io/ESP32-A2DP/html/class_linear_volume_control.html).
+
 ```
 
 __Not happy__ with the provided volume profiles ? Do you want to build a __left and right balance control__? You can easily provide your own implementation by just subclassing the VolumeControl class!
