@@ -6,6 +6,7 @@ Main
 - confirm_pin_code() was broken. It's working again and we provide an example
 - Provide the set_avrc_metadata_attribute_mask() method to fine tune the meta_data
 - Callbacks for audio state and connection state changes
+- The Channels structure has been renamed to Frame to better describe it's content
 
 V1.5.0
 - Change method names in A2DPSource to use snake_case.
