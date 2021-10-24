@@ -1,5 +1,5 @@
 Main
-- Additional functionality in A2DPSource
+- Additional functionality in A2DPSource (thanks to [limneos](https://github.com/limneos) for helping with the tests)
   - set_auto_reconnect (bool active)
   - set_auto_reconnect (esp_bd_addr_t addr)
   - set_volume (uint8_t volume)
