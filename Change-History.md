@@ -1,4 +1,13 @@
 Main
+- Additional functionality in A2DPSource
+  - set_auto_reconnect (bool active)
+  - set_auto_reconnect (esp_bd_addr_t addr)
+  - set_volume (uint8_t volume)
+  - get_volume()
+  - set_on_connection_state_changed (void(*callBack)(esp_a2d_connection_state_t state))
+  - set_on_audio_state_changed (void(*callBack)(esp_a2d_audio_state_t state))
+  - get_audio_state ()
+  - get_connection_state ()
 - Improved volume control (thanks to [elehobica](https://github.com/elehobica))
 - Improved 32 bit hifi example (thanks to [elehobica](https://github.com/elehobica))
 - Provided the abstract VolumeControl class with alternative subclass implementations
