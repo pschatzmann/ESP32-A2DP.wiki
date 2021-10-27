@@ -8,6 +8,7 @@ Main
   - set_on_audio_state_changed (void(*callBack)(esp_a2d_audio_state_t state))
   - get_audio_state ()
   - get_connection_state ()
+- set_on_connected2BT set_on_dis_connected2BT are obsolete! Please use set_on_audio_state_changed()
 - Improved volume control (thanks to [elehobica](https://github.com/elehobica))
 - Improved 32 bit hifi example (thanks to [elehobica](https://github.com/elehobica))
 - Provided the abstract VolumeControl class with alternative subclass implementations
