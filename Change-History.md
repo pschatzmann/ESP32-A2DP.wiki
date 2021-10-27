@@ -1,4 +1,5 @@
-Main
+
+V1.6.0
 - Additional functionality in A2DPSource (thanks to [limneos](https://github.com/limneos) for helping with the testing)
   - set_auto_reconnect (bool active)
   - set_auto_reconnect (esp_bd_addr_t addr)
