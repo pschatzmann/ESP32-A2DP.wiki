@@ -103,7 +103,7 @@ monitor_speed = 115200
 ### Final Comments
 I was using the lib_deps functionality. As an alternative you could remove the ```lib_deps = https://github.com/pschatzmann/ESP32-A2DP``` and do a git clone ```https://github.com/pschatzmann/ESP32-A2DP``` into the __lib folder__ 
 
-
+I high CORE_DEBUG_LEVEL helps to identify potential issues. It is however also a potential source of troubles and has a big impact on the stability and audio quality! - so try to keep it as low as possible!
 
  
 
