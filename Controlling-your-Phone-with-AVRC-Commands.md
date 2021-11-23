@@ -16,7 +16,7 @@ Please note however that a volume change on the phone is indeed changing the vol
 
 ## Support for AVRC Commands starting from ESP32 Release 2.0.0
 
-The Arduino ESP32 Release 2.0.0 is providing the ESP IDF 4.4 and therefore we have now access to the latest AVRC functionality. However this has not been officially released yet and is therefor only available if you add the development url https://raw.githubusercontent.com/espressif/arduino-esp32/gh-pages/package_esp32_dev_index.json to your Board Manager URLs.
+The Arduino ESP32 Release 2.0.0 (or later) is providing the ESP IDF 4.4 and therefore we have now access to the latest AVRC functionality. This is e.g.  available if you add the development url https://raw.githubusercontent.com/espressif/arduino-esp32/gh-pages/package_esp32_dev_index.json to your Board Manager URLs.
 
 Then the following commands are based on AVRC functionality:
 
