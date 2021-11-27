@@ -1,6 +1,7 @@
 Main
 - OneChannel8BitSoundData with example
 - new method set_swap_lr_channels() to swap left and right channels
+- Removed DEPRECATED methods: isConnected, set_on_connected2BT, set_on_dis_connected2BT
 
 V1.6.0
 - Additional functionality in A2DPSource (thanks to [limneos](https://github.com/limneos) for helping with the testing)
