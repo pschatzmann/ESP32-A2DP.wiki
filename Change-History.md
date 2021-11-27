@@ -1,5 +1,5 @@
 Main
-- OneChannel8BitSoundData with example
+- new class OneChannel8BitSoundData with example
 - new method set_swap_lr_channels() to swap left and right channels
 - Removed DEPRECATED methods: isConnected, set_on_connected2BT, set_on_dis_connected2BT
 
