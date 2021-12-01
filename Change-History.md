@@ -1,4 +1,5 @@
 Main
+- privided get_connected_source_name() method thanks to [Clark Bremer](https://github.com/clarkbremer)
 - added set_volume to bt_music_sender_write example
 - new class OneChannel8BitSoundData with bt_music_sender_write_8bit example
 - new method set_swap_lr_channels() to swap left and right channels
