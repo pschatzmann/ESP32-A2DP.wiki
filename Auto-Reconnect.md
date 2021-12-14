@@ -18,4 +18,21 @@ void loop() {
 }
 ```
 
-The default value for try_reconnect is 10. After the system tried unsuccessfully to reconnect, it will stop to retry and you need to start the connection from your Bluetooth Source (e.g. Mobile Phone) again
+The default value for try_reconnect is 10. After the system tried unsuccessfully to reconnect, it will stop to retry and you need to start the connection from your Bluetooth Source (e.g. Mobile Phone) again.
+
+You can deactivate the automatic reconnect with:
+
+```
+#include "BluetoothA2DPSink.h"
+
+BluetoothA2DPSink a2dp_sink;
+
+void setup() {
+  a2dp_sink.set_auto_reconnect(false);
+  a2dp_sink.start("MyMusic");  
+}
+
+void loop() {
+}
+```
+
