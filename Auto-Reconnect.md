@@ -1,6 +1,7 @@
 It has been requested, that there should be an automatic reconnect when the connection has been lost.
 This functionality has been implemented both on the A2DP Source and the A2DP Sink.
 
+## A2DP Source 
 I am not convinced that this is a good thing in all the cases, so I suggest that you explicitly specify if you want to have it active or not with the help of the ```set_auto_reconnect(bool active,bool onNormal, int count=AUTOCONNECT_TRY_NUM); ``` method. 
 
 To open a Sink the code would look as follows:
@@ -39,3 +40,6 @@ void loop() {
 }
 ```
 
+## A2DP Source
+
+Currently only the ```a2dp_source.set_auto_reconnect(bool)``` method is supported w/o any additional parameters
