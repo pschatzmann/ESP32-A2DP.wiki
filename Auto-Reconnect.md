@@ -19,10 +19,9 @@ void setup() {
 void loop() {
 }
 ```
-
-The default value for AUTOCONNECT_TRY_NUM is 1000. After the system tried unsuccessfully to reconnect, it will stop to retry and you need to start the connection from your Bluetooth Source (e.g. Mobile Phone) again. During this time it will be possible to open a connection from another Bluetooth source (e.g. phone).
-
-When ```onNormal``` is set to true, the system also tries to reconnect after some __normal disconnects__. This is rather agressive - but matches the legacy behavior. If you just want to reconnect on signal loss set the value to false!
+- The first parameter switches the functionality of or off. After the system tried unsuccessfully to reconnect, it will stop to retry and you need to start the connection from your Bluetooth Source (e.g. Mobile Phone) again. During this time it will be possible to open a connection from another Bluetooth source (e.g. phone).
+- When ```onNormal``` is set to true, the system also tries to reconnect after some __normal disconnects__. This is rather agressive - but matches the legacy behavior. If you just want to reconnect on signal loss set the value to false!
+- The default value for AUTOCONNECT_TRY_NUM is 1000.
 
 You can deactivate the automatic reconnect with:
 
