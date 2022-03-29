@@ -4,7 +4,7 @@ Main
 - Resolved BluetoothA2DPSource connection issues to some devices (thanks to [Rob Shockency](https://github.com/degnarraer))
 - new AVRC methods: fast_forward() and rewind() (thanks to [Clark Bremer](https://github.com/clarkbremer))
 - Add missing SRC for idf (thanks to [anisjonischkeit](https://github.com/anisjonischkeit))
-- corrected some missing connection_state callbacks (thanks to [lemiolemio](https://github.com/lemio))
+- corrected some missing connection_state callbacks (thanks to [Geert Roumen](https://github.com/lemio))
 - Issue error to log when esp_avrc_tg_set_rn_evt_cap fails
 - Enable easy detection of failed authentication (thanks to [hogthrob](https://github.com/hogthrob))
 - additional parameters for set_auto_reconnect method to better control the auto reconnect: void set_auto_reconnect(bool reconnect, bool afterNormalDisconnect=false, int count=AUTOCONNECT_TRY_NUM ).
