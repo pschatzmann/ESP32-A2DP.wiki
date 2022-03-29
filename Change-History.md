@@ -1,5 +1,5 @@
 Main
-- BluetoothA2DPSource connection issues (thanks to [Rob Shockency](https://github.com/degnarraer)
+- BluetoothA2DPSource connection issues (thanks to [Rob Shockency](https://github.com/degnarraer))
 - fast_forward() and rewind() (thanks to [Clark Bremer](https://github.com/clarkbremer))
 - Add missing SRC for idf (thanks to [anisjonischkeit](https://github.com/anisjonischkeit))
 - corrected some missing connection_state callbacks (thanks to (lemiolemio)[https://github.com/lemio])
