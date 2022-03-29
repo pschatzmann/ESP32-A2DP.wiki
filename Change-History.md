@@ -5,7 +5,7 @@ Main
 - corrected some missing connection_state callbacks (thanks to (lemiolemio)[https://github.com/lemio])
 - Issue error when esp_avrc_tg_set_rn_evt_cap fails
 - Enable easy detection of failed authentication (thanks to [hogthrob](https://github.com/hogthrob))
-- new void set_auto_reconnect(bool reconnect, bool afterNormalDisconnect=false, int count=AUTOCONNECT_TRY_NUM ) method to better control the auto reconnect.
+- additional parameters for set_auto_reconnect method to better control the auto reconnect: void set_auto_reconnect(bool reconnect, bool afterNormalDisconnect=false, int count=AUTOCONNECT_TRY_NUM ).
 - use different last_bda names for source and sink 
 - example for status callbacks: bt_music_receiver_status_callback.ino 
 - provided get_connected_source_name() method thanks to [Clark Bremer](https://github.com/clarkbremer)
