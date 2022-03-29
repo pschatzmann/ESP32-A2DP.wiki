@@ -1,6 +1,16 @@
 Main
-- privided get_connected_source_name() method thanks to [Clark Bremer](https://github.com/clarkbremer)
-- added set_volume to bt_music_sender_write example
+- BluetoothA2DPSource connection issues (thanks to [Rob Shockency](https://github.com/degnarraer)
+- fast_forward() and rewind() (thanks to [Clark Bremer](https://github.com/clarkbremer))
+- Add missing SRC for idf (thanks to [anisjonischkeit](https://github.com/anisjonischkeit))
+- corrected some missing connection_state callbacks (thanks to (lemiolemio)[https://github.com/lemio])
+- Issue error when esp_avrc_tg_set_rn_evt_cap fails
+- Enable easy detection of failed authentication (thanks to [hogthrob](https://github.com/hogthrob))
+- new void set_auto_reconnect(bool reconnect, bool afterNormalDisconnect=false, int count=AUTOCONNECT_TRY_NUM ) method to better control the auto reconnect.
+- use different last_bda name for source and sink 
+- example bt_music_receiver_status_callback.ino 
+- provided get_connected_source_name() method thanks to [Clark Bremer](https://github.com/clarkbremer)
+- Deactivated DEPRECATED methods: isConnected, set_on_connected2BT, set_on_dis_connected2BT,
+- added set_volume to bt_music_sender_write exa
 - new class OneChannel8BitSoundData with bt_music_sender_write_8bit example
 - new method set_swap_lr_channels() to swap left and right channels
 - Removed DEPRECATED methods: isConnected, set_on_connected2BT, set_on_dis_connected2BT
