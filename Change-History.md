@@ -1,4 +1,5 @@
 Main
+- Added proper compile errors for ESP32C3 and ESP32S2
 - BluetoothA2DPSource connection issues to some devices (thanks to [Rob Shockency](https://github.com/degnarraer))
 - new AVRC methods: fast_forward() and rewind() (thanks to [Clark Bremer](https://github.com/clarkbremer))
 - Add missing SRC for idf (thanks to [anisjonischkeit](https://github.com/anisjonischkeit))
