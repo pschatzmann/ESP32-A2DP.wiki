@@ -7,12 +7,12 @@ Main
 - Enable easy detection of failed authentication (thanks to [hogthrob](https://github.com/hogthrob))
 - additional parameters for set_auto_reconnect method to better control the auto reconnect: void set_auto_reconnect(bool reconnect, bool afterNormalDisconnect=false, int count=AUTOCONNECT_TRY_NUM ).
 - use different last_bda names for source and sink 
-- example for status callbacks: bt_music_receiver_status_callback.ino 
 - provided get_connected_source_name() method thanks to [Clark Bremer](https://github.com/clarkbremer)
 - Deactivated DEPRECATED methods: isConnected, set_on_connected2BT, set_on_dis_connected2BT,
 - added set_volume to bt_music_sender_write exa
 - new class OneChannel8BitSoundData with bt_music_sender_write_8bit example
 - new method set_swap_lr_channels() to swap left and right channels
+- example for status callbacks: bt_music_receiver_status_callback.ino 
 - Removed DEPRECATED methods: isConnected, set_on_connected2BT, set_on_dis_connected2BT
 
 V1.6.0
