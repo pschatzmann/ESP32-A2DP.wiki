@@ -1,4 +1,6 @@
 Main
+- None
+V1.7.0
 - Renamed CURRENT_ESP_IDF to ESP_IDF_4
 - Added not supported compile errors for ESP32C3 and ESP32S2
 - Resolved BluetoothA2DPSource connection issues to some devices (thanks to [Rob Shockency](https://github.com/degnarraer))
