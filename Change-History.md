@@ -1,6 +1,6 @@
 Main
 - BluetoothA2DPSource connection issues to some devices (thanks to [Rob Shockency](https://github.com/degnarraer))
-- fast_forward() and rewind() (thanks to [Clark Bremer](https://github.com/clarkbremer))
+- new AVRC methods: fast_forward() and rewind() (thanks to [Clark Bremer](https://github.com/clarkbremer))
 - Add missing SRC for idf (thanks to [anisjonischkeit](https://github.com/anisjonischkeit))
 - corrected some missing connection_state callbacks (thanks to (lemiolemio)[https://github.com/lemio])
 - Issue error when esp_avrc_tg_set_rn_evt_cap fails
