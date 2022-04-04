@@ -16,6 +16,8 @@ framework = arduino
 lib_deps = https://github.com/pschatzmann/ESP32-A2DP
 build_flags = -DCORE_DEBUG_LEVEL=5
 monitor_speed = 115200
+monitor_filters = esp32_exception_decoder
+
 ```
 3. Add your desired Arduino sketch into the __src directory__ e.g.
 ```
