@@ -95,7 +95,7 @@ platform = https://github.com/platformio/platform-espressif32.git#feature/arduin
 board = esp32dev
 framework = arduino
 lib_deps = https://github.com/pschatzmann/ESP32-A2DP.git
-platform_packages = platformio/framework-arduinoespressif32 @ https://github.com/espressif/arduino-esp32.git#2.0.1-RC1
+platform_packages = platformio/framework-arduinoespressif32 @ https://github.com/espressif/arduino-esp32.git#2.0.2
 build_flags = -DCORE_DEBUG_LEVEL=5
 monitor_speed = 115200
 monitor_filters = esp32_exception_decoder
