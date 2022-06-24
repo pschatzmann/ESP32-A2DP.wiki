@@ -1,5 +1,5 @@
 Different Arduino/IDF versions are using up a different amount of RAM. The more recent the version the more RAM is needed.
-With the latest change Espressif is also recommending to use a _separate ringbuffer and task_ to manage the output. You can try to fine tune the memory requirements by calling the following methods before the start():
+With the latest change Espressif is also recommending to use a __separate ringbuffer and task__ to manage the output. You can try to fine tune the memory requirements by calling the following methods before the start():
 
 - set_event_stack_size() - default value is 3K
 - set_i2s_stack_size()  -default value is 2K
