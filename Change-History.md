@@ -1,5 +1,11 @@
-Main
-- None
+V1.7.1
+- Support to determine RSSI with example: set_rssi_active(), set_rssi_callback(), get_last_rssi()
+- Provide new method get_avrc_peer_rn_cap_bits()
+- I2S output in separate task with ringbuffer: Thanks to [mitchjs](https://github.com/mitchjs)
+- Correct esp-idf version check: Thanks to [cfint](https://github.com/cfint)
+- Fixed Bluetooth Source pairing so it works with more devices: Thanks to [Rob Shockency](https://github.com/degnarraer)
+- Added fast_forward and rewind commands: Thanks to [Clark Bremer](https://github.com/clarkbremer)
+
 
 V1.7.0
 - Renamed CURRENT_ESP_IDF to ESP_IDF_4
