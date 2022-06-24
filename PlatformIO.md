@@ -84,7 +84,7 @@ entry 0x400806a8
 - After you confirmed that everything is working you should consider to lower the debug level in platformio.ini because a high log level might impact the sound quality!
 
 ### IDF Release 4.0
-If you want to use IDF Release 4.0 which comes with arduino-esp32 2.0.0, the following should work:
+If you want to use IDF Release 4.0 which comes with arduino-esp32 2.0.3, the following should work:
 ```
 [platformio]
 description = A2DP Example
@@ -95,7 +95,7 @@ platform = https://github.com/platformio/platform-espressif32.git#feature/arduin
 board = esp32dev
 framework = arduino
 lib_deps = https://github.com/pschatzmann/ESP32-A2DP.git
-platform_packages = platformio/framework-arduinoespressif32 @ https://github.com/espressif/arduino-esp32.git#2.0.2
+platform_packages = platformio/framework-arduinoespressif32 @ https://github.com/espressif/arduino-esp32.git#2.0.3
 build_flags = -DCORE_DEBUG_LEVEL=5
 monitor_speed = 115200
 monitor_filters = esp32_exception_decoder
