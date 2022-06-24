@@ -5,3 +5,4 @@ With the latest change Espressif is using a separate ringbuffer and task to mana
 - set_i2s_stack_size() (default value is 2K)
 - set_i2s_ringbuffer_size() (default value is 4K)
 
+You can use the legacy logic which is writing directly to I2S (w/o using an additional buffer) by using the BluetoothA2DPSinkMinRAM class instead of the BluetoothA2DPSink.
