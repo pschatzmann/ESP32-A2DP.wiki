@@ -84,7 +84,7 @@ entry 0x400806a8
 - After you confirmed that everything is working you should consider to lower the debug level in platformio.ini because a high log level might impact the sound quality!
 
 ### IDF Release 4.0
-If you want to use IDF Release 4.0 which comes with arduino-esp32 2.0.3, the following should work:
+If you want to use IDF Release 4.0 which comes with arduino-esp32 >= 2.0.0, the following should work:
 ```
 [platformio]
 description = A2DP Example
