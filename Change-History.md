@@ -1,6 +1,7 @@
 Main
 - Provide BluetoothA2DPSinkQueued class which uses an additional Queue between A2DP and I2S
 - Redesign reconnect logic to prevent an automatic reconnect after a disconnect has been requested via the API or from the remote system
+
 V1.7.1
 - Support to determine RSSI with example: set_rssi_active(), set_rssi_callback(), get_last_rssi()
 - Provide new method get_avrc_peer_rn_cap_bits()
