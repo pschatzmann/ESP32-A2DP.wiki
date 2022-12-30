@@ -85,7 +85,7 @@ BCK   |   BCK (GPIO26)
 DIN   |   OUT (GPIO22)
 LCK   |   WS (GPIO25)
 GND   |   GND
-VIN   |   3.3
+VIN   |   5V
 
 
 ### Any 32 bit DAC
