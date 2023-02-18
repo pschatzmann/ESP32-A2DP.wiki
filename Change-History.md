@@ -1,5 +1,5 @@
 Main
-- raw_stream_reader callback
+- raw_stream_reader callback to provide data before volume is applied
 - Remove warnings, fix failing examples, Github Action to auto compile …
 - Added support for obsolete Channels
 - Task Shutdown on Sink::end() 
