@@ -1,4 +1,8 @@
 Main
+- [add raw_stream_reader (](https://github.com/pschatzmann/ESP32-A2DP/commit/f4fafff637654c8661823323c668ca3b80eb564c)https://github.com/pschatzmann/ESP32-A2DP/pull/357[)](https://github.com/pschatzmann/ESP32-A2DP/commit/f4fafff637654c8661823323c668ca3b80eb564c)
+- [Remove warnings, fix failing examples, Github Action to auto compile …](https://github.com/pschatzmann/ESP32-A2DP/commit/9762522cfb0fa3a03881cee577f3401faa0f980a) 
+
+V1.7.2
 - Provide BluetoothA2DPSinkQueued class which uses an additional Queue between A2DP and I2S
 - Redesign reconnect logic to prevent an automatic reconnect after a disconnect has been requested via the API or from the remote system
 - increased volume for bt_music_receiver_32bit_ext example
