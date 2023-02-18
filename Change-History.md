@@ -1,7 +1,9 @@
 Main
-- [raw_stream_reader callback](https://github.com/pschatzmann/ESP32-A2DP/commit/f4fafff637654c8661823323c668ca3b80eb564c)
-- [Remove warnings, fix failing examples, Github Action to auto compile …](https://github.com/pschatzmann/ESP32-A2DP/commit/9762522cfb0fa3a03881cee577f3401faa0f980a) 
-
+- raw_stream_reader callback
+- Remove warnings, fix failing examples, Github Action to auto compile …
+- Added support for obsolete Channels
+- Task Shutdown on Sink::end() 
+- Added missing #pragma once guards to BluetoothA2DPSinkQueued.h
 V1.7.2
 - Provide BluetoothA2DPSinkQueued class which uses an additional Queue between A2DP and I2S
 - Redesign reconnect logic to prevent an automatic reconnect after a disconnect has been requested via the API or from the remote system
