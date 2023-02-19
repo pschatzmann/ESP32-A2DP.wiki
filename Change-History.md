@@ -1,5 +1,5 @@
 Main
-- raw_stream_reader callback to provide data before volume is applied. Thanks to [ArthurKoba](https://github.com/pschatzmann/ESP32-A2DP/commits?author=ArthurKoba)
+- New raw_stream_reader callback to provide data before volume is applied. Thanks to [ArthurKoba](https://github.com/pschatzmann/ESP32-A2DP/commits?author=ArthurKoba)
 - Remove warnings, fix failing examples, Github Action to auto compile. Thanks to [designer2k2](https://github.com/pschatzmann/ESP32-A2DP/commits?author=designer2k2)
 - Task Shutdown on Sink::end(). Thanks to [rbuehlma](https://github.com/pschatzmann/ESP32-A2DP/commits?author=rbuehlma)
 - New set_ssid_callback() method to select unknown ssid dynamically
