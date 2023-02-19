@@ -1,9 +1,10 @@
 Main
-- raw_stream_reader callback to provide data before volume is applied
-- Remove warnings, fix failing examples, Github Action to auto compile …
-- Added support for obsolete Channels
-- Task Shutdown on Sink::end() 
+- raw_stream_reader callback to provide data before volume is applied. Thanks to [ArthurKoba](https://github.com/pschatzmann/ESP32-A2DP/commits?author=ArthurKoba)
+- Remove warnings, fix failing examples, Github Action to auto compile. Thanks to [designer2k2](https://github.com/pschatzmann/ESP32-A2DP/commits?author=designer2k2)
+- (Re)Added support for obsolete Channels, so that old examples copied from the Web still compile
+- Task Shutdown on Sink::end(). Thanks to [rbuehlma](https://github.com/pschatzmann/ESP32-A2DP/commits?author=rbuehlma)
 - Added missing #pragma once guards to BluetoothA2DPSinkQueued.h
+- New set_ssid_callback() method to select unknown ssid dynamically
 
 V1.7.2
 - Provide BluetoothA2DPSinkQueued class which uses an additional Queue between A2DP and I2S
