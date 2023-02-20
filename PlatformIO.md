@@ -21,6 +21,7 @@ monitor_filters = esp32_exception_decoder
 ```
 3. Add your desired Arduino sketch into the __src directory__ e.g.
 ```
+#include <Arduino.h>
 #include "BluetoothA2DPSink.h"
 
 BluetoothA2DPSink a2dp_sink;
