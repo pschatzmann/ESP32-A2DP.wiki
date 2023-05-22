@@ -5,6 +5,8 @@ Main
 - New set_ssid_callback() method to select unknown ssid dynamically
 - Added missing #pragma once guards to BluetoothA2DPSinkQueued.h
 - (Re)Added support for obsolete Channels, so that old examples copied from the Web still compile
+- Move set_event_queue_size (int size) and set_event_stack_size (int size) to common; increase values for source
+- Class Documentation using modules
 
 V1.7.2
 - Provide BluetoothA2DPSinkQueued class which uses an additional Queue between A2DP and I2S
