@@ -1,5 +1,6 @@
 Main
 - Activate SPP only on request
+- Fix set_volume being pure on A2DPNoVolumeControl; Added missing overrides
 
 V1.7.3
 - New raw_stream_reader callback to provide data before volume is applied. Thanks to [ArthurKoba](https://github.com/pschatzmann/ESP32-A2DP/commits?author=ArthurKoba)
