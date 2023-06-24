@@ -1,5 +1,6 @@
 Main
 - Activate SPP only on request
+
 V1.7.3
 - New raw_stream_reader callback to provide data before volume is applied. Thanks to [ArthurKoba](https://github.com/pschatzmann/ESP32-A2DP/commits?author=ArthurKoba)
 - Remove warnings, fix failing examples, Github Action to auto compile. Thanks to [designer2k2](https://github.com/pschatzmann/ESP32-A2DP/commits?author=designer2k2)
