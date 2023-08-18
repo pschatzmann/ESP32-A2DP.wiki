@@ -1,8 +1,20 @@
-Please feel free to report a bug, but do not forget to specify the Arduino ESP32 Version that you are using.
+I spent a lot of time to provide a comprehensive and complete documentation. So please read the documentation first and check the issues and discussions before posting any new ones on Github.
+
+Open issues only for bugs and if it is not a bug, use a discussion: Provide enough information about
+
+the selected scenario/sketch
+what exactly you are trying to do
+your hardware
+your software versions
+to enable others to understand and reproduce your issue.
+
+Finally above all don't send me any e-mails or post questions on my personal website!
+
+
+## Software Versions 
 
 In Arduino go to Tools -> Boards -> Board Manager and type "ESP32"
 
 You will the see e.g. esp32 by Espressif version __2.0.1__ 
 
-Also do not forget to provide your use case with an explanation what you are trying to achieve.
 
