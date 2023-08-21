@@ -2,10 +2,10 @@ I spent a lot of time to provide a comprehensive and complete documentation. So 
 
 Open issues only for bugs and if it is not a bug, use a discussion: Provide enough information about
 
-the selected scenario/sketch
-what exactly you are trying to do
-your hardware
-your software versions
+- the selected scenario/sketch
+- what exactly you are trying to do
+- your hardware
+- your software versions
 to enable others to understand and reproduce your issue.
 
 Finally above all don't send me any e-mails or post questions on my personal website!
