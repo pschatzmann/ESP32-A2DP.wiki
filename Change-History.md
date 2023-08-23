@@ -1,6 +1,11 @@
 Main
 - Activate SPP only on request
 - Fix set_volume being pure on A2DPNoVolumeControl; Added missing overrides
+- Prefer get_peer_name() over get_connected_source_name() for A2DPSink
+- Correct bug in set_local_name() for A2DPSource
+- Correct compile error in bt_music_sender_disconnect.ino example
+- Provide get_name() to both A2DPSink and A2DPSource
+- Added Serial.begin() to bt_music_sender_disconnect.ino example
 
 V1.7.3
 - New raw_stream_reader callback to provide data before volume is applied. Thanks to [ArthurKoba](https://github.com/pschatzmann/ESP32-A2DP/commits?author=ArthurKoba)
