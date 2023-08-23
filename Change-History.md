@@ -1,5 +1,5 @@
 Main
-- Activate SPP only on request
+- Activate SPP (Serial protocol) only on request
 - Fix set_volume being pure on A2DPNoVolumeControl; Added missing overrides
 - Prefer get_peer_name() over get_connected_source_name() for A2DPSink
 - Correct bug in set_local_name() for A2DPSource
