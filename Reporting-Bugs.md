@@ -15,6 +15,6 @@ Finally above all don't send me any e-mails or post questions on my personal web
 
 In Arduino go to Tools -> Boards -> Board Manager and type "ESP32"
 
-You will the see e.g. esp32 by Espressif version __2.0.1__ 
+You will the see e.g. esp32 by Espressif version __2.0.11__ 
 
 
