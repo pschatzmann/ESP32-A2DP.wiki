@@ -87,6 +87,15 @@ LCK   |   WS (GPIO25)
 GND   |   GND
 VIN   |   5V
 
+Solder Bridges:
+
+H1L: FLT - Filter select : Normal latency (Low) / Low latency (High)
+H2L: DEMP - De-emphasis control for 44.1kHz sampling rate: Off (Low) / On (High)
+H3L: XSMT - Soft mute control: Soft mute (Low) / soft un-mute (High)
+H4L: FMT - Audio format selection : I2S (Low) / Left justified (High)
+
+The default settings should work quite fine!
+
 
 ### Any 32 bit DAC
 
