@@ -6,7 +6,7 @@ Main
 - Correct compile error in bt_music_sender_disconnect.ino example
 - Provide get_name() to both A2DPSink and A2DPSource
 - Added Serial.begin() to bt_music_sender_disconnect.ino example
-- examples: status callback
+- BluetoothA2DPSource example: status callback
 - BluetoothA2DPSource add lost process_user_state_callbacks
 - BluetoothA2DPSource: Unhandled events change from from Error to Warning
 - Provide compile option A2DP_I2S_SUPPORT to deactivate I2S
