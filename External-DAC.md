@@ -94,7 +94,7 @@ Solder Bridges:
 - H3L: XSMT - Soft mute control: Soft mute (Low) / soft un-mute (High)
 - H4L: FMT - Audio format selection : I2S (Low) / Left justified (High)
 
-The default settings should work quite fine! However if you encounter any issues I suggest that you try with FLT:Low, DEMP: Low, XSMT: High, FMT: Low
+Normally it's working w/o any soldering! However if you encounter any issues I suggest that you try with FLT:Low, DEMP: Low, XSMT: High, FMT: Low
 
 
 ### Any 32 bit DAC
