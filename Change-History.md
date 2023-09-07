@@ -6,12 +6,12 @@ Main
 - Correct compile error in bt_music_sender_disconnect.ino example
 - Provide get_name() to both A2DPSink and A2DPSource
 - Added Serial.begin() to bt_music_sender_disconnect.ino example
-- [examples: status callback](https://github.com/pschatzmann/ESP32-A2DP/commit/de852be5f4ee71d8db81ba104af36618e1162d65)
-- [BluetoothA2DPSource add lost process_user_state_callbacks](https://github.com/pschatzmann/ESP32-A2DP/commit/8b63ba14590a41d961f8d307bdf52a5f70dd4f17)
-- [Source: Unhandled events from Error to Warning](https://github.com/pschatzmann/ESP32-A2DP/commit/307266513c1654d767255f1cbad267ca7be6ac45)
--[Support for A2DP_I2S_SUPPORT false](https://github.com/pschatzmann/ESP32-A2DP/commit/2b0505f3f0b20ce0e906b242022414a853b9ced6)
-- [Prefer get_peer_name over get_connected_source_name](https://github.com/pschatzmann/ESP32-A2DP/commit/af43d80f5495774b0a50ce997a82be7fefb1a591)
-- [Adding option to specify device name (](https://github.com/pschatzmann/ESP32-A2DP/commit/be717281dbcedfc894c36b791abd14a65f30d908)https://github.com/pschatzmann/ESP32-A2DP/pull/457[)](https://github.com/pschatzmann/ESP32-A2DP/commit/be717281dbcedfc894c36b791abd14a65f30d908) 
+- examples: status callback
+- BluetoothA2DPSource add lost process_user_state_callbacks
+- BluetoothA2DPSource: Unhandled events from Error to Warning
+- Support for A2DP_I2S_SUPPORT false
+- Prefer get_peer_name() over get_connected_source_name()
+- Adding option to specify device name with set_local_name()
 
 @jmsunseri
 
