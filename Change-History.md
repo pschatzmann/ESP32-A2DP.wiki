@@ -8,8 +8,8 @@ Main
 - Added Serial.begin() to bt_music_sender_disconnect.ino example
 - examples: status callback
 - BluetoothA2DPSource add lost process_user_state_callbacks
-- BluetoothA2DPSource: Unhandled events from Error to Warning
-- Support for A2DP_I2S_SUPPORT false
+- BluetoothA2DPSource: Unhandled events change from from Error to Warning
+- Provide compile option A2DP_I2S_SUPPORT to deactivate I2S
 - Prefer get_peer_name() over get_connected_source_name()
 - Adding option to specify device name with set_local_name()
 
