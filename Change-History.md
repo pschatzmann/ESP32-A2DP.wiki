@@ -12,6 +12,9 @@ Main
 - Provide compile option A2DP_I2S_SUPPORT to deactivate I2S
 - Prefer get_peer_name() over get_connected_source_name()
 - Adding option to specify device name with set_local_name()
+- Support for new IDF 5 events
+- Prevent compile error for ESP_BT_GAP_ACL_CONN_CMPL_STAT_EVT before idf 4.4.4
+
 
 V1.7.3
 - New raw_stream_reader callback to provide data before volume is applied. Thanks to [ArthurKoba](https://github.com/pschatzmann/ESP32-A2DP/commits?author=ArthurKoba)
