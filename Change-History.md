@@ -14,6 +14,7 @@ Main
 - Adding option to specify device name with set_local_name()
 - Support for new IDF 5 events
 - Prevent compile error for ESP_BT_GAP_ACL_CONN_CMPL_STAT_EVT before idf 4.4.4
+- Changed the default setting, so that there is not automatic reconnect!
 
 
 V1.7.3
