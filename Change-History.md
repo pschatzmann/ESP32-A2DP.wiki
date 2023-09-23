@@ -1,6 +1,6 @@
 Main
 
-V1.7.3
+V1.7.4
 
 - Activate SPP (Serial protocol) only on request
 - Fix set_volume being pure on A2DPNoVolumeControl; Added missing overrides
