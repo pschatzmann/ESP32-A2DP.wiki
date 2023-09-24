@@ -44,4 +44,6 @@ void loop() {
 
 ## A2DP Source
 
-Currently only the ```a2dp_source.set_auto_reconnect(bool)``` method is supported w/o any additional parameters
+Currently only the ```a2dp_source.set_auto_reconnect(bool)``` method is supported w/o any additional parameters.
+
+Please note that when you just restart the ESP32, you might end up in the situation where you can't reconnect to the Bluetooth Speaker, because it did not notice that the connection got lost. To prevent this you need either properly end A2DP via the API or restart your speaker.
