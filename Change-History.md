@@ -1,4 +1,9 @@
 Main
+- define set_scan_mode_connectable_default as abstract
+- bt_music_receiver_datacallback.ino remove time limit
+- Support for Arduino 3.0.0: Use AudioTools for I2S
+- Cleanup version checks using ESP_IDF_VERSION
+- Obsolete i2s_mclk_pin_select() in 5.1.1
 
 V1.7.4
 
