@@ -1,3 +1,49 @@
+## Audio Output
+
+We use the AudioTools library to define the output devices.
+
+### A Simple I2S Example (A2DP Sink) 
+```
+#include "BluetoothA2DPSink.h"
+
+I2SStream out;
+BluetoothA2DPSink a2dp_sink(out);
+
+void setup() {
+    auto cfg = out.defaultConfig();
+    config.pin_bck = 26;
+    config.pin_ws = 25;
+    config.pin_data = 22;
+
+    out.begin(cfg); 
+    a2dp_sink.start("MyMusic");
+}
+
+void loop() {
+    delay(100);
+}
+```
+### Output to the Internal DAC
+
+```
+#include "BluetoothA2DPSink.h"
+
+AnalogAudioStream out;
+BluetoothA2DPSink a2dp_sink(out);
+
+void setup() {
+    auto cfg = out.defaultConfig();
+    out.begin(cfg); 
+    a2dp_sink.start("MyMusic");
+}
+
+void loop() {
+    delay(100);
+}
+```
+The output goes now to the DAC pins GPIO25 (Channel 1) and GPIO26 (Channel 2).
+
+
 ## Legacy Audio Output
 
 ### A Simple I2S Example (A2DS Sink) using default Pins
