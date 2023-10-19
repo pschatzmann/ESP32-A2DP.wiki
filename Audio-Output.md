@@ -1,6 +1,7 @@
 ## Audio Output
 
-We use the AudioTools library to define the output devices.
+We use the AudioTools library to define the output devices. This logic is used when A2DP_I2S_AUDIOTOOLS is set to true in config.h
+
 
 ### A Simple I2S Example (A2DP Sink) 
 ```
@@ -45,6 +46,8 @@ The output goes now to the DAC pins GPIO25 (Channel 1) and GPIO26 (Channel 2).
 
 
 ## Legacy Audio Output
+
+This logic is used when A2DP_I2S_AUDIOTOOLS is set to false in config.h
 
 ### A Simple I2S Example (A2DS Sink) using default Pins
 Here is the simplest example which just uses the proper default settings:
