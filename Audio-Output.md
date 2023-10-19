@@ -24,7 +24,9 @@ void loop() {
     delay(100);
 }
 ```
-Please note that the i2s configuration parameters depend on the i2s implementation.
+
+Here is the detailed information about the [ I2S config API](https://pschatzmann.github.io/arduino-audio-tools/classaudio__tools_1_1_i2_s_config.html)
+
 
 ### Output to the Internal DAC
 
