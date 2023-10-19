@@ -24,6 +24,8 @@ void loop() {
     delay(100);
 }
 ```
+Please note that the i2s configuration parameters depend on the i2s implementation.
+
 ### Output to the Internal DAC
 
 ```
