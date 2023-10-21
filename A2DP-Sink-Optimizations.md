@@ -1,5 +1,8 @@
 Different Arduino/IDF versions are using up a different amount of RAM. The more recent the version the more RAM is needed.
-With the latest change Espressif is also recommending to use a __separate ringbuffer and task__ to manage the output. This option is using additional RAM. You can try to fine tune the memory requirements by calling the following methods before the start():
+
+With the latest change Espressif is also recommending to use a __separate ringbuffer and task__ to manage the output. This option is using additional RAM so I decide to make this optional. 
+
+You can try to fine tune the memory requirements by calling the following methods before the start():
 
 ## BluetoothA2DPSink
 
