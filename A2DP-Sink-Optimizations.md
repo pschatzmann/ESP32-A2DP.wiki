@@ -21,7 +21,7 @@ You can use this extended provided by the [BluetoothA2DPSinkQueued](https://psch
 - set_i2s_ringbuffer_prefetch_percent() - default 70
 - set_i2s_task_priority()  - default configMAX_PRIORITIES - 3
 - set_i2s_write_size_upto() - default 240 * 6 = 1440
-- set_i2s_ticks() - default 20
+- set_i2s_ticks() - default 20 (ms)
 
 ## I2S
 
