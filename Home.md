@@ -1,7 +1,7 @@
 - [Design Overview](https://github.com/pschatzmann/ESP32-A2DP/wiki/Design-Overview)
 - [Using an extneral DAC](https://github.com/pschatzmann/ESP32-A2DP/wiki/External-DAC)
 - [Automatic Reconnect](https://github.com/pschatzmann/ESP32-A2DP/wiki/Auto-Reconnect)
-- [A2DP Sink and RAM](https://github.com/pschatzmann/ESP32-A2DP/wiki/A2DP-Sink-and-RAM)
+- [Optimizations](https://github.com/pschatzmann/ESP32-A2DP/wiki/A2DP-Sink-and-RAM)
 - [WIFI and Bluetooth Coexistence](https://github.com/pschatzmann/ESP32-A2DP/wiki/WIFI-and-A2DP-Coexistence)
 - [Volume Control](https://github.com/pschatzmann/ESP32-A2DP/wiki/Volume-Control)
 - [Controlling your Phone with AVRC commands](https://github.com/pschatzmann/ESP32-A2DP/wiki/Controlling-your-Phone-with-AVRC-Commands)
