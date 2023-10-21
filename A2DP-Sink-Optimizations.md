@@ -6,7 +6,7 @@ You can try to fine tune the memory requirements by calling the following method
 
 ## BluetoothA2DPSink
 
-The [BluetoothA2DPSink](https://pschatzmann.github.io/ESP32-A2DP/html/class_bluetooth_a2_d_p_sink.html) provides the default implementation of a Bluetooth Speaker. You can try to adjust the following parameters
+The [BluetoothA2DPSink](https://pschatzmann.github.io/ESP32-A2DP/html/class_bluetooth_a2_d_p_sink.html) provides the default implementation of a Bluetooth Speaker. The audio is directly written to I2S. You can try to adjust the following parameters
 
 - set_event_stack_size() - default value is 3K
 - set_event_queue_size() - default 20
