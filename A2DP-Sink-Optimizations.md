@@ -14,7 +14,7 @@ The [BluetoothA2DPSink](https://pschatzmann.github.io/ESP32-A2DP/html/class_blue
 
 ## BluetoothA2DPSinkQueued
 
-You can use this extended provided by the [BluetoothA2DPSinkQueued](https://pschatzmann.github.io/ESP32-A2DP/html/class_bluetooth_a2_d_p_sink_queued.html) class. This way you will need about 33K more RAM. This can potentially correct some lost audio depending of the combination of number of volume changes, the selected log level and the source Operating System (e.g. IOS seems to be potentially a source of trouble here).
+You can use the queued approach with the [BluetoothA2DPSinkQueued](https://pschatzmann.github.io/ESP32-A2DP/html/class_bluetooth_a2_d_p_sink_queued.html) class. This way you will need about 33K more RAM. This can potentially correct some lost audio depending of the combination of number of volume changes, the selected log level and the source Operating System (e.g. IOS seems to be potentially a source of trouble here).
 
 - set_event_stack_size() - default value is 3K
 - set_event_queue_size() - default 20
