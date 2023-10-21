@@ -23,3 +23,11 @@ You can use this extended provided by the [BluetoothA2DPSinkQueued](https://psch
 - set_i2s_write_size_upto() - default 240 * 6
 - set_i2s_ticks() - default 20
 
+## I2S
+
+I2S is also providing a buffer that is defined with the help of the buffer size and buffer count. Increasing the buffer makes the signal more stable at the cost of RAM usage.
+
+- dma_buf_count = 8,
+- dma_buf_len = 64,
+
+
