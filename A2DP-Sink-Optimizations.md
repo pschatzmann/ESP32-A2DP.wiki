@@ -5,13 +5,13 @@ With the latest change Espressif is also recommending to use a __separate ringbu
 The [BluetoothA2DPSink](https://pschatzmann.github.io/ESP32-A2DP/html/class_bluetooth_a2_d_p_sink.html) provides the default implementation of a Bluetooth Speaker. You can try to adjust the following parameters
 
 - set_event_stack_size() - default value is 3K
-- set_event_queue_size()
+- set_event_queue_size() - default 20
 - set_task_priority()
 
 ## BluetoothA2DPSinkQueued
 
 - set_event_stack_size() - default value is 3K
-- set_event_queue_size() 
+- set_event_queue_size() - default 20
 - set_task_priority()
 - set_i2s_stack_size()  - default value is 2K
 - set_i2s_ringbuffer_size() - default value is 32 * 1024
