@@ -15,7 +15,7 @@ You can use this extended provided by the [BluetoothA2DPSinkQueued](https://psch
 
 - set_event_stack_size() - default value is 3K
 - set_event_queue_size() - default 20
-- set_task_priority()
+- set_task_priority() - default: configMAX_PRIORITIES - 10
 - set_i2s_stack_size()  - default value is 2K
 - set_i2s_ringbuffer_size() - default value is 32 * 1024
 - set_i2s_ringbuffer_prefetch_percent() - default 70
