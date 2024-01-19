@@ -1,4 +1,4 @@
-Different Arduino/IDF versions are using up a different amount of RAM and PROGMEM. The more recent the version the more is needed.
+Different Arduino/IDF versions are using up a different amount of __RAM__ and __PROGMEM__. The more recent the version the more is needed.
 
 If the sketch does not fit into the available PROGMEM you need to correct the Partition Scheme Setting: I recommend to use Huge APP! 
 
