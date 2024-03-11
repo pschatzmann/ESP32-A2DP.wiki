@@ -1,5 +1,6 @@
 - [Design Overview](https://github.com/pschatzmann/ESP32-A2DP/wiki/Design-Overview)
 - [Using an extneral DAC](https://github.com/pschatzmann/ESP32-A2DP/wiki/External-DAC)
+- [Program Memory](https://github.com/pschatzmann/ESP32-A2DP/wiki/Program-Memory)
 - [Automatic Reconnect](https://github.com/pschatzmann/ESP32-A2DP/wiki/Auto-Reconnect)
 - [Optimizations](https://github.com/pschatzmann/ESP32-A2DP/wiki/A2DP-Sink-Optimizations)
 - [WIFI and Bluetooth Coexistence](https://github.com/pschatzmann/ESP32-A2DP/wiki/WIFI-and-A2DP-Coexistence)
