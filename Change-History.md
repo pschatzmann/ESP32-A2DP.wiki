@@ -1,4 +1,15 @@
-Main 
+Main
+- Move output from sink to separate classes
+
+V1.8.0
+- Use AudioTools as Output Library
+
+V1.7.5
+- Cleanup config.h and version checks
+- Example for AudioKit
+- Support interoperability with BLE with example
+- Corrected compile error for Arduino ESP 1.0.6
+- Corrected inconsistencies in the reporting of isConnected() 
 - define set_scan_mode_connectable_default as abstract
 - bt_music_receiver_datacallback.ino remove time limit
 - Support for Arduino 3.0.0: Use AudioTools for I2S
