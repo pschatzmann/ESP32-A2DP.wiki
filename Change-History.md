@@ -1,5 +1,5 @@
 Main
-- Move output from sink to separate classes
+- Move output functionality from sink to separate classes
 
 V1.8.0
 - Use AudioTools as Output Library
