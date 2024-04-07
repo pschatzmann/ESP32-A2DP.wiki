@@ -3,6 +3,8 @@ Main
 
 V1.8.0
 - Use AudioTools as Output Library
+- Updated documentation
+- Updated examples
 
 V1.7.5
 - Cleanup config.h and version checks
