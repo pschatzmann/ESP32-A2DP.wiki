@@ -1,4 +1,4 @@
-Espressif is retiring the legacy I2S API. So with Arduino ESP32 3.0.0 this legacy API will not be available any more.
+Espressif is retiring the legacy I2S API. So with Arduino ESP32 3.0.0 (which is based on IDF 5.1) this legacy API will not be available any more.
 
 You can still use it in older releases.  
 
