@@ -1,4 +1,4 @@
-For the time beeing only the __regular ESP32__ microcontrollers are supported!
+Only the __regular ESP32__ microcontrollers are supported!
 
 The esp32-s2, esp32-s3 and esp32-c2 do not support classic bluetooth, so A2DP is not possible.
 
