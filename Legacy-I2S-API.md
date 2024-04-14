@@ -116,7 +116,7 @@ void loop() {
 
 The output goes now to the DAC pins GPIO25 (Channel 1) and GPIO26 (Channel 2).
 
-# Legacy API and External DAC
+## Legacy API and External DAC
 
 Here is the [link to the legacy information](https://github.com/pschatzmann/ESP32-A2DP/wiki/External-DAC)
 
