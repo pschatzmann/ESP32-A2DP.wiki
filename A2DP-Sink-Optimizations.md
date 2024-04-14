@@ -34,6 +34,21 @@ This can potentially correct some lost audio depending of the combination of num
 
 I2S is also providing a buffer that is defined with the help of the buffer size and buffer count. Increasing the buffer makes the signal more stable at the cost of RAM usage and additional lag.
 
+### AudioTools
+```C++
+    auto cfg = i2s.defaultConfig();
+    cfg.buffer_size = 64;
+    cfg.buffer_count = 8;
+    //cfg.pin_bck = 14;
+    //cfg.pin_ws = 15;
+    //cfg.pin_data = 22;
+    i2s.begin(cfg);
+```
+
+
+### Legacy I2S
+
+
 - dma_buf_count = 8,
 - dma_buf_len = 64,
 
