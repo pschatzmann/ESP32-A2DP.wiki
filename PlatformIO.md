@@ -88,7 +88,7 @@ entry 0x400806a8
 
 ### Specifying the ESP32 Arduino Core Version
 
-You can request a specific ESP32 core version with the help of platform_packages.
+You can request a specific ESP32 core version (e.g. 2.0.3) with the help of platform_packages.
 
 ```
 [platformio]
