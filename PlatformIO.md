@@ -14,6 +14,7 @@ platform = espressif32
 board = esp32dev
 framework = arduino
 lib_deps = https://github.com/pschatzmann/ESP32-A2DP
+           https://github.com/pschatzmann/arduino-audio-tools.git
 build_flags = -DCORE_DEBUG_LEVEL=5
 monitor_speed = 115200
 monitor_filters = esp32_exception_decoder
@@ -22,13 +23,14 @@ monitor_filters = esp32_exception_decoder
 3. Add your desired Arduino sketch into the __src directory__ e.g.
 ```
 #include <Arduino.h>
+#include "AudioTools.h"
 #include "BluetoothA2DPSink.h"
 
-BluetoothA2DPSink a2dp_sink;
+I2SStream i2s;
+BluetoothA2DPSink a2dp_sink(i2s);
 
 void setup() {
-  Serial.begin(115200);
-  a2dp_sink.start("MyMusic");  
+    a2dp_sink.start("MyMusic");
 }
 
 void loop() {
@@ -95,14 +97,14 @@ default_envs = esp32dev
 platform = https://github.com/platformio/platform-espressif32.git#feature/arduino-upstream
 board = esp32dev
 framework = arduino
-lib_deps = https://github.com/pschatzmann/ESP32-A2DP.git
+lib_deps = https://github.com/pschatzmann/ESP32-A2DP
+           https://github.com/pschatzmann/arduino-audio-tools.git
 platform_packages = platformio/framework-arduinoespressif32 @ https://github.com/espressif/arduino-esp32.git#2.0.3
 build_flags = -DCORE_DEBUG_LEVEL=5
 monitor_speed = 115200
 monitor_filters = esp32_exception_decoder
 
 ```
-
 
 ### Final Comments
 I was using the lib_deps functionality. As an alternative you could remove the ```lib_deps = https://github.com/pschatzmann/ESP32-A2DP``` and do a git clone ```https://github.com/pschatzmann/ESP32-A2DP``` into the __lib folder__ 
