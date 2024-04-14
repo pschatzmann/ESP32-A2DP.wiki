@@ -49,8 +49,8 @@ I2S is also providing a buffer that is defined with the help of the buffer size 
 ### Legacy I2S
 
 ```C++
-BluetoothA2DPSink a2dp_sink;
-a2dp_sink.set_dma_buf_count(8);
-a2dp_sink.set_dma_buf_len(64);
-
+    BluetoothA2DPSink a2dp_sink;
+    a2dp_sink.set_dma_buf_count(8);
+    a2dp_sink.set_dma_buf_len(64);
+```
 
