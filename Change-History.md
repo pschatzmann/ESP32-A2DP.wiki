@@ -2,6 +2,7 @@ Main
 - Move output functionality from sink to separate classes
 - Corrections to SimpleExponentialVolumeControl and LinearVolumeControl 
 - Make sure that I2S is not used when it has been deactivated (is_output is set to false)
+- Continue to provide Legacy examples
 
 V1.8.0
 - Use AudioTools as Output Library
