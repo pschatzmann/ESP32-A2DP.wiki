@@ -86,8 +86,10 @@ entry 0x400806a8
 - You could replace the sketch with any other example that can be found in __.pio/libdeps/esp32dev/ESP32-A2DP/examples__
 - After you confirmed that everything is working you should consider to lower the debug level in platformio.ini because a high log level might impact the sound quality!
 
-### IDF Release 4.0
-If you want to use IDF Release 4.0 which comes with arduino-esp32 >= 2.0.0, the following should work:
+### Specifying the ESP32 Arduino Core Version
+
+You can request a specific ESP32 core version with the help of platform_packages.
+
 ```
 [platformio]
 description = A2DP Example
