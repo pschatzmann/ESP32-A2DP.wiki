@@ -32,7 +32,7 @@ This can potentially correct some lost audio depending of the combination of num
 
 ## Legacy I2S
 
-I2S is also providing a buffer that is defined with the help of the buffer size and buffer count. Increasing the buffer makes the signal more stable at the cost of RAM usage.
+I2S is also providing a buffer that is defined with the help of the buffer size and buffer count. Increasing the buffer makes the signal more stable at the cost of RAM usage and additional lag.
 
 - dma_buf_count = 8,
 - dma_buf_len = 64,
