@@ -30,7 +30,7 @@ This can potentially correct some lost audio depending of the combination of num
 - set_i2s_write_size_upto() - default 240 * 6 = 1440
 - set_i2s_ticks() - default 20 (ms)
 
-## Legacy I2S
+## I2S
 
 I2S is also providing a buffer that is defined with the help of the buffer size and buffer count. Increasing the buffer makes the signal more stable at the cost of RAM usage and additional lag.
 
@@ -46,7 +46,7 @@ I2S is also providing a buffer that is defined with the help of the buffer size 
 ```
 
 
-### I2S
+### Legacy I2S
 
 ```C++
     BluetoothA2DPSink a2dp_sink;
