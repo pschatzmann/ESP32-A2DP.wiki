@@ -46,7 +46,7 @@ I2S is also providing a buffer that is defined with the help of the buffer size 
 ```
 
 
-### Legacy I2S
+### I2S
 
 ```C++
     BluetoothA2DPSink a2dp_sink;
