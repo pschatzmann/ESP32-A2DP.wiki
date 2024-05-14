@@ -1,10 +1,15 @@
 Main
-- Move output functionality from sink to separate classes
+- tbd
+
+V1.8.2
+- Continue to provide Legacy examples
 - Corrections to SimpleExponentialVolumeControl and LinearVolumeControl 
 - Make sure that I2S is not used when it has been deactivated (is_output is set to false)
-- Continue to provide Legacy examples
 - A2DPSource: support of volume buttons on Bluetooth speakers
 - A2DPSink: added avrc_rn_play_pos_callback method (thanks to [zyphlar](https://github.com/pschatzmann/ESP32-A2DP/commits?author=zyphlar))
+
+V1.8.1
+- Move output functionality from sink to separate classes
 - Added example for 32 bit output
 
 V1.8.0
