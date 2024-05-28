@@ -20,7 +20,7 @@ monitor_speed = 115200
 monitor_filters = esp32_exception_decoder
 
 ```
-You can set the variables defined in config.h: e.g. -DA2DP_I2S_AUDIOTOOLS=1 is activating the output via AudioTools and -DA2DP_LEGACY_I2S_SUPPORT=1 is activating the legacy output support 
+In the build_flags you can also set the variables defined in config.h: e.g. -DA2DP_I2S_AUDIOTOOLS=1 is activating the output via AudioTools and -DA2DP_LEGACY_I2S_SUPPORT=1 is activating the legacy output support 
 
 3. Add your desired Arduino sketch into the __src directory__ e.g.
 ```
