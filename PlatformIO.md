@@ -15,11 +15,13 @@ board = esp32dev
 framework = arduino
 lib_deps = https://github.com/pschatzmann/ESP32-A2DP
            https://github.com/pschatzmann/arduino-audio-tools.git
-build_flags = -DCORE_DEBUG_LEVEL=2 -DA2DP_I2S_AUDIOTOOLS=1
+build_flags = -DCORE_DEBUG_LEVEL=2 
 monitor_speed = 115200
 monitor_filters = esp32_exception_decoder
 
 ```
+You can set the variables defined in config.h: e.g. -DA2DP_I2S_AUDIOTOOLS=1 is activating the output via AudioTools and -DA2DP_LEGACY_I2S_SUPPORT=1 is activating the legacy output support 
+
 3. Add your desired Arduino sketch into the __src directory__ e.g.
 ```
 #include <Arduino.h>
