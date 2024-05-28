@@ -15,7 +15,7 @@ board = esp32dev
 framework = arduino
 lib_deps = https://github.com/pschatzmann/ESP32-A2DP
            https://github.com/pschatzmann/arduino-audio-tools.git
-build_flags = -DCORE_DEBUG_LEVEL=2
+build_flags = -DCORE_DEBUG_LEVEL=2 -DA2DP_I2S_AUDIOTOOLS=1
 monitor_speed = 115200
 monitor_filters = esp32_exception_decoder
 
