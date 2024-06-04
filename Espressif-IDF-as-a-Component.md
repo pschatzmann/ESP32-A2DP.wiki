@@ -116,7 +116,7 @@ idf.py -p /dev/ttyUSB0 monitor
 
 This [example can also be found on Github](https://github.com/pschatzmann/idf-example-a2dp.git). 
 
-The CMakeList.txt in A2DP/src is using the legacy I2S API:
+The CMakeList.txt in A2DP/src is defining the legacy I2S API to be used:
 
 ```
 idf_component_register(
