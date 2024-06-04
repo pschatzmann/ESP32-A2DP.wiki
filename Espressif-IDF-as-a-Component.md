@@ -70,9 +70,11 @@ extern "C" void app_main(void){
 
 ```
 
-- Correct the CMakeLists.txt in main to consist of the following line - we need to change the .c to .cpp!
+- Correct the CMakeLists.txt in main (if necessary) to consist of the following line!
 ```
-idf_component_register(SRCS "esp32-a2dp.cpp" INCLUDE_DIRS ".")
+FILE(GLOB_RECURSE app_sources ${CMAKE_SOURCE_DIR}/src/*.*)
+
+idf_component_register(SRCS ${app_sources})
 
 ```
 
@@ -112,4 +114,28 @@ idf.py -p /dev/ttyUSB0 monitor
 
 ```
 
-This [example can also be found on Github](https://github.com/pschatzmann/idf-example-a2dp.git)
+This [example can also be found on Github](https://github.com/pschatzmann/idf-example-a2dp.git). 
+
+The CMakeList.txt in A2DP/src is using the legacy I2S API:
+
+```
+idf_component_register(
+    SRC_DIRS src
+    INCLUDE_DIRS src 
+    REQUIRES bt esp_common freertos hal log nvs_flash driver
+)
+
+target_compile_options(${COMPONENT_LIB} PUBLIC -DA2DP_LEGACY_I2S_SUPPORT=1 -DA2DP_I2S_AUDIOTOOLS=0 -Wno-error -Wno-format -fpermissive)
+```
+If you want to use the AudioTools as output library, you will need something like the follows:
+
+```
+idf_component_register(
+    SRC_DIRS "src"
+    INCLUDE_DIRS src /home/pschatzmann/Development/Arduino/libraries/arduino-audio-tools/src
+    REQUIRES bt esp_common freertos hal log nvs_flash driver
+)
+
+target_compile_options(${COMPONENT_LIB} PUBLIC -DA2DP_LEGACY_I2S_SUPPORT=0 -DA2DP_I2S_AUDIOTOOLS=1 -DESP32_CMAKE=1 -Wno-error -Wno-format -fpermissive)
+```
+
