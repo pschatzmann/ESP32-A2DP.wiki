@@ -57,7 +57,7 @@ void setup(){
 }
 
 void loop(){
-   a2dp_sink.delay_ms( 500 );
+   a2dp_sink.delay_ms( 500 ); // or use vTaskDelay()
 }
 
 
