@@ -142,4 +142,4 @@ target_compile_options(${COMPONENT_LIB} PUBLIC -DA2DP_LEGACY_I2S_SUPPORT=0 -DA2D
 - The INCLUDE_DIRS must contain the src directory of the audio tools
 - A2DP_LEGACY_I2S_SUPPORT must be false and A2DP_I2S_AUDIOTOOLS must be true
 - Add DESP32_CMAKE=1 to tell the AudioTools that you compile with IDF w/o Arduino
-- You will also might need to adjust the partition table to make the sketch fit
+- You will also might need to adjust the partition table and/or remove the debug information to make the sketch fit with the help of some custom configuration: pio run -t menuconfig
