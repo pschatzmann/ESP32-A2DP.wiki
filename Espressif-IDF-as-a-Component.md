@@ -113,9 +113,9 @@ Example:
 idf.py -p /dev/ttyUSB0 monitor
 
 ```
-### Defining the Output
-
 This [example can also be found on Github](https://github.com/pschatzmann/idf-example-a2dp.git). 
+
+### Defining the Output
 
 The CMakeList.txt in A2DP/src is defining the legacy I2S API to be used:
 
