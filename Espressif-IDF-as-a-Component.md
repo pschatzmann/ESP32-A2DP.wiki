@@ -113,6 +113,7 @@ Example:
 idf.py -p /dev/ttyUSB0 monitor
 
 ```
+### Defining the Output
 
 This [example can also be found on Github](https://github.com/pschatzmann/idf-example-a2dp.git). 
 
@@ -141,3 +142,18 @@ target_compile_options(${COMPONENT_LIB} PUBLIC -DA2DP_LEGACY_I2S_SUPPORT=0 -DA2D
 - The INCLUDE_DIRS must contain the src directory of the audio tools
 - A2DP_LEGACY_I2S_SUPPORT must be false and A2DP_I2S_AUDIOTOOLS must be true
 - Add DESP32_CMAKE=1 to tell the AudioTools that you compile with IDF w/o Arduino
+- You will also need to adjust the partition table e.g.
+```
+#
+# Partition Table
+#
+# CONFIG_PARTITION_TABLE_SINGLE_APP is not set
+CONFIG_PARTITION_TABLE_SINGLE_APP_LARGE=y
+# CONFIG_PARTITION_TABLE_TWO_OTA is not set
+# CONFIG_PARTITION_TABLE_CUSTOM is not set
+CONFIG_PARTITION_TABLE_CUSTOM_FILENAME="partitions.csv"
+CONFIG_PARTITION_TABLE_FILENAME="partitions_singleapp_large.csv"
+CONFIG_PARTITION_TABLE_OFFSET=0x8000
+CONFIG_PARTITION_TABLE_MD5=y
+# end of Partition Table
+```
