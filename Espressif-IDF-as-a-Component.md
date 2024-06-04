@@ -138,4 +138,6 @@ idf_component_register(
 
 target_compile_options(${COMPONENT_LIB} PUBLIC -DA2DP_LEGACY_I2S_SUPPORT=0 -DA2DP_I2S_AUDIOTOOLS=1 -DESP32_CMAKE=1 -Wno-error -Wno-format -fpermissive)
 ```
-
+- The INCLUDE_DIRS must contain the src directory of the audio tools
+- A2DP_LEGACY_I2S_SUPPORT must be false and A2DP_I2S_AUDIOTOOLS must be true
+- Add DESP32_CMAKE=1 to tell the AudioTools that you compile with IDF w/o Arduino
