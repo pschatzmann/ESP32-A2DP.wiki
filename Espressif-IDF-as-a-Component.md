@@ -128,7 +128,7 @@ idf_component_register(
 
 target_compile_options(${COMPONENT_LIB} PUBLIC -DA2DP_LEGACY_I2S_SUPPORT=1 -DA2DP_I2S_AUDIOTOOLS=0 -Wno-error -Wno-format -fpermissive)
 ```
-If you want to use the AudioTools as output library, you will need something like the follows:
+If you want to use the output functionality with the __AudioTools as output library__, you will need something like the follows:
 
 ```
 idf_component_register(
