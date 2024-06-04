@@ -57,7 +57,7 @@ void setup(){
 }
 
 void loop(){
-   delay( 500 );
+   a2dp_sink.delay_ms( 500 );
 }
 
 
