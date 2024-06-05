@@ -2,7 +2,7 @@ Main
 - Set default sample rate to 44100 to be reported before startup
 - Prevent AudioTools warning for a2dp source
 - Added variable timer for play pos notification set_avrc_rn_play_pos_callback() 
-- Correcting sequence of is_i2s_active flag to prevent errors with Queue
+- Correcting sequence of is_i2s_active flag to prevent errors with BluetoothA2DPSinkQueued
 - Compile Error message for unsopported C6
 - Support for IDF 5.2.1
 - Remove dependency from Arduino API for delay() and millis()
