@@ -3,7 +3,7 @@ Main
 - Prevent AudioTools warning for a2dp source
 - Added variable timer for play pos notification set_avrc_rn_play_pos_callback() 
 - Correcting sequence of is_i2s_active flag to prevent errors with BluetoothA2DPSinkQueued
-- Compile Error message for unsopported C6
+- Added Compile Error message for C6 which does not support Bluetooth Classic
 - Support for IDF 5.2.1
 - Remove dependency from Arduino API for delay() and millis()
 - Rename btStart() to bt_start() to follow naming conventions.
