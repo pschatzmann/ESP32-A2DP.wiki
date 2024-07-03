@@ -1,3 +1,4 @@
 - [There is not enough program memory for my sketch and I am getting a linker error](https://github.com/pschatzmann/ESP32-A2DP/wiki/Program-Memory)
 - [Why is there no example for a web radio](https://github.com/pschatzmann/ESP32-A2DP/wiki/WIFI-and-A2DP-Coexistence)
 - [It does not work on my processor](https://github.com/pschatzmann/ESP32-A2DP/wiki/Support-for-esp32-c3%3F)
+- Some feature is not working: [how can I analyze what's going on ](https://github.com/pschatzmann/ESP32-A2DP#logging)?
