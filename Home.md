@@ -1,3 +1,4 @@
+- [Frequently asked questions](https://github.com/pschatzmann/ESP32-A2DP/wiki/FAQ)
 - [Design Overview](https://github.com/pschatzmann/ESP32-A2DP/wiki/Design-Overview)
 - [Legacy I2S API](https://github.com/pschatzmann/ESP32-A2DP/wiki/Legacy-I2S-API)
 - [Using an extneral DAC](https://github.com/pschatzmann/arduino-audio-tools/wiki/External-DAC)
