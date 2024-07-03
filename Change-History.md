@@ -1,12 +1,32 @@
 Main
-- Set default sample rate to 44100 to be reported before startup
+- n/a
+
+V1.8.3
+- Set default sample rate to 44100
 - Prevent AudioTools warning for a2dp source
-- Added variable timer for play pos notification set_avrc_rn_play_pos_callback() 
-- Correcting sequence of is_i2s_active flag to prevent errors with BluetoothA2DPSinkQueued
-- Added Compile Error message for C6 which does not support Bluetooth Classic
+- correct set_output()
+- config.h A2DP_I2S_AUDIOTOOLS via platformio
+- Added variable timer for play pos notification, RN_TRACK_CHANGE setter (#560)
+- set_avrc_rn_play_pos_callback define default interval to 10 sec
+- Update is_i2s_active before deactivating i2s- 
+- Error message for ESP32 C6
 - Support for IDF 5.2.1
-- Remove dependency from Arduino API for delay() and millis()
-- Rename btStart() to bt_start() to follow naming conventions.
+- update cmake: add BluetoothA2DPOutput.cpp
+- cmake prevent errors
+- Linker error
+- Remove dependency from Arduino API for delay and millis()
+- check esp_bt_controller_init
+- Fix broken btStart in Arduino
+- bt_init print error codes
+- Compile error with ESP 5.0
+- playing status example better messages
+- Arduino I2S w/o AudioTools
+- Sink: provide get_output()
+- new methods: set_output_active() and is_output_active()
+- increase A2DP_I2S_MAX_WRITE_SIZE to 5k
+- 32 bit example: clean up includes
+- end(): timout A2DP_DISCONNECT_LIMIT
+
 
 V1.8.2
 - Continue to provide Legacy examples
