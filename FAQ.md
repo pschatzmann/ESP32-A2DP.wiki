@@ -2,4 +2,4 @@
 - [Why is there no example for a web radio](https://github.com/pschatzmann/ESP32-A2DP/wiki/WIFI-and-A2DP-Coexistence)
 - [Does is work with my processor ?](https://github.com/pschatzmann/ESP32-A2DP/wiki/Support-for-esp32-c3%3F)
 - Some feature is not working: [how can I analyze what's going on ](https://github.com/pschatzmann/ESP32-A2DP#logging)?
-- How do I [adapt the functionality](https://github.com/pschatzmann/ESP32-A2DP/wiki/Design-Overview) ?
+- How do I [adapt or extend the functionality](https://github.com/pschatzmann/ESP32-A2DP/wiki/Design-Overview) ?
