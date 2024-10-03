@@ -22,7 +22,8 @@ monitor_filters = esp32_exception_decoder
 
 ```
 In the build_flags you can also set the variables defined in config.h: e.g. -DA2DP_I2S_AUDIOTOOLS=1 is activating the output via AudioTools and -DA2DP_LEGACY_I2S_SUPPORT=1 is activating the legacy output support.
-In order to fit into the PROGMEM you need to specify the partition scheme. 
+
+If you use a2dp with the audio tools, you need to specify the partition scheme to make sure that you have enough PROGMEM for the application.  
 
 3. Add your desired Arduino sketch into the __src directory__ e.g.
 ```
