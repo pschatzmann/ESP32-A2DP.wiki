@@ -1,6 +1,11 @@
 Main
 - n/a
 
+V1.8.4
+- Support for Arduino esp32 core 3.1 / IDF 5.1.4
+- Use actual FreeRTOS typedef types in code (support legacy code with defines)
+- Improvments in README
+
 V1.8.3
 - Set default sample rate to 44100
 - Prevent AudioTools warning for a2dp source
@@ -26,7 +31,6 @@ V1.8.3
 - increase A2DP_I2S_MAX_WRITE_SIZE to 5k
 - 32 bit example: clean up includes
 - end(): timout A2DP_DISCONNECT_LIMIT
-
 
 V1.8.2
 - Continue to provide Legacy examples
