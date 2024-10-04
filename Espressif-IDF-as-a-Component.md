@@ -117,7 +117,7 @@ This [example can also be found on Github](https://github.com/pschatzmann/idf-ex
 
 ### Defining the Output
 
-The CMakeList.txt in A2DP/src is defining the legacy I2S API to be used:
+The CMakeList.txt in A2DP/src is defining the [legacy I2S API](https://github.com/pschatzmann/ESP32-A2DP/wiki/Legacy-I2S-API) to be used:
 
 ```
 idf_component_register(
