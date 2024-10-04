@@ -46,7 +46,7 @@ cd main
 mv esp32-a2dp.c esp32-a2dp.cpp
 ```
 
-- Define the content of your main program esp32-a2dp.cpp. Example:
+- Define the content of your main program esp32-a2dp.cpp. Example (for IDF <5.0 or output via callbacks only):
 ```
 #include "BluetoothA2DPSink.h"
 
