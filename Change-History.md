@@ -1,4 +1,7 @@
 Main
+- tbd
+
+V1.8.4
 - Support for idf 5.1.4
 - Rename bt_music_receiver_simple example
 - Added method is_discovery_active to A2DP source
