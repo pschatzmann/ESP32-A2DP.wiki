@@ -1,5 +1,13 @@
 Main
-- n/a
+- Support for idf 5.1.4
+- Rename bt_music_receiver_simple example
+- Added method is_discovery_active to A2DP source
+- Added set_bt_discovery_mode_callback to A2DP source
+- Added set_valid_cod_service and isValidAudioService() to A2DP to A2DP source
+- Remove player_init status flag
+- Update to latest AudioTools version (includes convention, logger)
+- Corrected misspelled set_rssi_callback
+- Doxygen support for external enums and typedefs
 
 V1.8.4
 - Support for Arduino esp32 core 3.1 / IDF 5.1.4
