@@ -1,5 +1,7 @@
 I spent a lot of time to provide a comprehensive and complete documentation. So please read the documentation first and check the issues and discussions before posting any new ones on Github.
 
+Before reporting a but make sure that you have the latest version of this library installed. There is nothing more frustrating then chasing errors which have already been corrected!
+
 Open issues only for bugs and if it is not a bug, use a discussion: Provide enough information about
 
 - the selected scenario/sketch
