@@ -15,7 +15,7 @@ To open a Sink - with auto reconnect active - the code would look as follows:
 BluetoothA2DPSink a2dp_sink;
 
 void setup() {
-  a2dp_sink.set_auto_reconnect(true, 1000){
+  a2dp_sink.set_auto_reconnect(true, 1000);
   a2dp_sink.start("MyMusic");  
 }
 
