@@ -4,4 +4,4 @@ The esp32-s2, esp32-s3, esp32-c2 and esp32-c3 and other variants do not support 
 
 Please do not file any issues or discussions! 
 
-If you have any doubt, check the datasheet of your processor and verify that Classic Bluetooth is available.
+If you have any doubt, check the __datasheet of your processor__ and verify that Classic Bluetooth is available.
