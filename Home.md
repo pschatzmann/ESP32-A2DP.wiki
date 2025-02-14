@@ -14,4 +14,4 @@
 - [Reporting Bugs](https://github.com/pschatzmann/ESP32-A2DP/wiki/Reporting-Bugs)
 - [Support for esp32-c3, esp32-s2, esp32-s2...?](https://github.com/pschatzmann/ESP32-A2DP/wiki/Support-for-esp32-c3%3F)
 - [Change History](https://github.com/pschatzmann/ESP32-A2DP/wiki/Change-History)
-- [Star Hisory](https://github.com/pschatzmann/ESP32-A2DP/wiki/Start-History)
+- [Star Hisory](https://github.com/pschatzmann/ESP32-A2DP/wiki/Star-History)
