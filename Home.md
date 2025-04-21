@@ -16,4 +16,3 @@
 - [Change History](https://github.com/pschatzmann/ESP32-A2DP/wiki/Change-History)
 - [Star Hisory](https://github.com/pschatzmann/ESP32-A2DP/wiki/Star-History)
 
-[[![Star History Chart](https://api.star-history.com/svg?repos=pschatzmann/ESP32-A2DP)]](https://api.star-history.com/svg?repos=pschatzmann/ESP32-A2DP)
