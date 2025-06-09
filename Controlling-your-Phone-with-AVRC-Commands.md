@@ -1,5 +1,5 @@
 ## Support for AVRC Commands starting from ESP32 Release 1.0.6
-I have added the following AVRC commmands, that you can use to 'control' your A2DP Source (Mobile Phone):
+I have added the following AVRC commmands, that you can use to 'control' your A2DP Source (Mobile Phone) if you are connected and the A2DP source application supports them:
 
 - play();
 - pause();
