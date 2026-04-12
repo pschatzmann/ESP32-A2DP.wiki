@@ -43,7 +43,7 @@ void loop() {
 
 ## A2DP Source
 
-The same logic applies for the BluetoothA2DPSource: The system tries to reconnect n-times to the last successful address, before it resorts into scanning for the requested name. 
+The same logic applies for the BluetoothA2DPSource: The system tries to directly connect n-times to the last successful address, before it resorts into scanning for the requested name. 
 
 ## Notes
 
