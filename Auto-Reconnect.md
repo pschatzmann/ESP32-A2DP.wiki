@@ -47,4 +47,4 @@ The same logic applies for the BluetoothA2DPSource: The system tries to directly
 
 ## Notes
 
-__Please note that when you just restart the ESP32, you might end up in the situation where you can't reconnect to the Bluetooth Speaker, because it did not notice that the connection got lost. To prevent this you need either properly end A2DP via the API or restart your speaker.__ This is issue is independent on the set_auto_reconnect setting selected above! 
+__Please note that when you just restart the ESP32, you might end up in the situation where you can't reconnect to the Bluetooth device, because it did not notice that the connection got lost. To prevent this you need either properly end A2DP via the API or restart your speaker.__ This is issue is independent on the set_auto_reconnect setting selected above! 
