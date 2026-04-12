@@ -33,7 +33,7 @@ You can deactivate the automatic reconnect with:
 BluetoothA2DPSink a2dp_sink;
 
 void setup() {
-  a2dp_sink.set_auto_reconnect(false);
+  a2dp_sink.set_auto_reconnect(false); // default setting
   a2dp_sink.start("MyMusic");  
 }
 
@@ -43,6 +43,6 @@ void loop() {
 
 ## A2DP Source
 
-Currently only the ```a2dp_source.set_auto_reconnect(bool)``` method is supported w/o any additional parameters.
+The same logic applies for the BluetoothA2DPSource!
 
 __Please note that when you just restart the ESP32, you might end up in the situation where you can't reconnect to the Bluetooth Speaker, because it did not notice that the connection got lost. To prevent this you need either properly end A2DP via the API or restart your speaker.__ This is issue is independent on the set_auto_reconnect setting selected above! 
