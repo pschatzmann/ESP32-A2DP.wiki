@@ -30,12 +30,13 @@ CONFIG_BT_SPP_ENABLED=y
 CONFIG_BT_BLE_ENABLED=n
 ```
 
-- Add the "ESP32-A2DP" component to your project
+- Add the "ESP32-A2DP" and "AudioTools" components to your project
 
 ```
 mkdir components
 cd components
 git clone https://github.com/pschatzmann/ESP32-A2DP.git
+git clone https://github.com/pschatzmann/arduino-audio-tools
 ```
 
 - Define your main program component in the main project directory
@@ -48,9 +49,11 @@ mv esp32-a2dp.c esp32-a2dp.cpp
 
 - Define the content of your main program esp32-a2dp.cpp. Example (for IDF <5.0 or output via callbacks only):
 ```
+#include "AudioTools.h"
 #include "BluetoothA2DPSink.h"
 
-BluetoothA2DPSink a2dp_sink;
+I2SStream i2s;
+BluetoothA2DPSink a2dp_sink(i2s);
 
 void setup(){
   a2dp_sink.start("MyMusic");  
@@ -89,6 +92,7 @@ idf_component_register(SRCS ${app_sources})
     - esp32-a2dp.cpp
   - components
     - ESP32-A2DP
+    - arduino-audio-tools
 
 ```
 
@@ -116,35 +120,23 @@ idf.py -p /dev/ttyUSB0 monitor
 This [example can also be found on Github](https://github.com/pschatzmann/idf-example-a2dp.git). 
 
 ### Defining the Output
-
-The CMakeList.txt in A2DP/src is defining the [legacy I2S API](https://github.com/pschatzmann/ESP32-A2DP/wiki/Legacy-I2S-API) to be used:
+You can fine tune the output with the help of the compile options defined intThe CMakeList.txt in A2DP/src. 
+If you want to use the output functionality with the __AudioTools as output library__, you will need something like the follows:
 
 ```
-idf_component_register(
-    SRC_DIRS src
-    INCLUDE_DIRS src 
-    REQUIRES bt esp_common freertos hal log nvs_flash driver
-)
+target_compile_options(${COMPONENT_LIB} PUBLIC -DA2DP_LEGACY_I2S_SUPPORT=0 -DA2DP_I2S_AUDIOTOOLS=1 -DESP32_CMAKE=1 -Wno-error -Wno-format -fpermissive)
+```
+- A2DP_LEGACY_I2S_SUPPORT must be false and A2DP_I2S_AUDIOTOOLS must be true
+- Add DESP32_CMAKE=1 to tell the AudioTools that you compile with IDF w/o Arduino
+- You will also might need to adjust the partition table and/or remove the debug information to make the sketch fit with the help of some custom configuration by running menuconfig or pio run -t menuconfig if you are using PlatformIO
 
+If you want to use the [legacy I2S API](https://github.com/pschatzmann/ESP32-A2DP/wiki/Legacy-I2S-API):
+
+```
 target_compile_options(${COMPONENT_LIB} PUBLIC -DA2DP_LEGACY_I2S_SUPPORT=1 -DA2DP_I2S_AUDIOTOOLS=0 -Wno-error -Wno-format -fpermissive)
 ```
 If you want to use the output functionality using the [__Callbacks__](https://github.com/pschatzmann/ESP32-A2DP?tab=readme-ov-file#accessing-the-sink-data-stream-with-callbacks), you will need something like the follows:
 - A2DP_LEGACY_I2S_SUPPORT must be false and A2DP_I2S_AUDIOTOOLS must be false
 
-If you want to use the output functionality with the __AudioTools as output library__, you will need something like the follows:
-
-```
-idf_component_register(
-    SRC_DIRS "src"
-    INCLUDE_DIRS src /home/pschatzmann/Development/Arduino/libraries/arduino-audio-tools/src
-    REQUIRES bt esp_common freertos hal log nvs_flash driver
-)
-
-target_compile_options(${COMPONENT_LIB} PUBLIC -DA2DP_LEGACY_I2S_SUPPORT=0 -DA2DP_I2S_AUDIOTOOLS=1 -DESP32_CMAKE=1 -Wno-error -Wno-format -fpermissive)
-```
-- The INCLUDE_DIRS must contain the src directory of the audio tools
-- A2DP_LEGACY_I2S_SUPPORT must be false and A2DP_I2S_AUDIOTOOLS must be true
-- Add DESP32_CMAKE=1 to tell the AudioTools that you compile with IDF w/o Arduino
-- You will also might need to adjust the partition table and/or remove the debug information to make the sketch fit with the help of some custom configuration by running menuconfig or pio run -t menuconfig if you are using PlatformIO
 
 
