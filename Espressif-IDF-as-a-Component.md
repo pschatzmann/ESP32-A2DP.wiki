@@ -135,7 +135,7 @@ If you want to use the [legacy I2S API](https://github.com/pschatzmann/ESP32-A2D
 ```
 target_compile_options(${COMPONENT_LIB} PUBLIC -DA2DP_LEGACY_I2S_SUPPORT=1 -DA2DP_I2S_AUDIOTOOLS=0 -Wno-error -Wno-format -fpermissive)
 ```
-If you just want to use the output functionality via the [__Callbacks__](https://github.com/pschatzmann/ESP32-A2DP?tab=readme-ov-file#accessing-the-sink-data-stream-with-callbacks), you will need something like the follows:
+If you just want to use the output functionality via the [__Callbacks__](https://github.com/pschatzmann/ESP32-A2DP?tab=readme-ov-file#accessing-the-sink-data-stream-with-callbacks):
 - both A2DP_LEGACY_I2S_SUPPORT can be false and A2DP_I2S_AUDIOTOOLS can be false
 
 
