@@ -1,5 +1,5 @@
-Main
-- tbd
+Later
+- [Releases](https://github.com/pschatzmann/ESP32-A2DP/releases)
 
 V1.8.4
 - Support for idf 5.1.4
