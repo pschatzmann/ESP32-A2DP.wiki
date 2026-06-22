@@ -2,6 +2,7 @@
 - [Design Overview](https://github.com/pschatzmann/ESP32-A2DP/wiki/Design-Overview)
 - [Legacy I2S API](https://github.com/pschatzmann/ESP32-A2DP/wiki/Legacy-I2S-API)
 - [Using an extneral DAC](https://github.com/pschatzmann/arduino-audio-tools/wiki/External-DAC)
+- [Sampe Rate](https://github.com/pschatzmann/ESP32-A2DP/wiki/Sample-Rate)
 - [Program Memory](https://github.com/pschatzmann/ESP32-A2DP/wiki/Program-Memory)
 - [Automatic Reconnect](https://github.com/pschatzmann/ESP32-A2DP/wiki/Auto-Reconnect)
 - [Optimizations](https://github.com/pschatzmann/ESP32-A2DP/wiki/A2DP-Sink-Optimizations)
