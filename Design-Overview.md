@@ -7,6 +7,16 @@ This page is for you if you want to understand how the library works, or if you 
 - The method names use the [snake_case convention](https://en.wikipedia.org/wiki/Snake_case).
 - All methods are __virtual__: if you have project specific requirements that can't be resolved with callbacks, you can __create your own subclass and override the method__ that you want to change or extend. There is usually no need to change the library code.
 
+## Supported Frameworks
+
+Because the core only depends on ESP-IDF, the library can be used with:
+
+- Arduino
+- [PlatformIO](https://github.com/pschatzmann/ESP32-A2DP/wiki/PlatformIO)
+- [Espressif IDF](https://github.com/pschatzmann/ESP32-A2DP/wiki/Espressif-IDF-as-a-Component)
+
+This restriction however limits the provided examples: most of them use the AudioTools library for the audio output.
+
 ## Classes
 
 | Class | Purpose |
