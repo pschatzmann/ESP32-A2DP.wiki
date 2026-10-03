@@ -59,6 +59,8 @@ void setup() {
 void loop() { delay(1000); }
 ```
 
+`A2DPDecoderAAC` advertises AAC-LC only. Call `set_he_aac(true)` before `start()` if your decoder can also handle HE-AAC and HE-AAC v2.
+
 You can call `mime()` to find out which codec is active, e.g. "audio/sbc" or "audio/aac".
 
 The full sketch is in the [bt_music_receiver_codec](https://github.com/pschatzmann/ESP32-A2DP/tree/main/examples/bt_music_receiver_codec) example.
@@ -68,6 +70,8 @@ The full sketch is in the [bt_music_receiver_codec](https://github.com/pschatzma
 `A2DPEncoderSBC` wraps an `audio_tools::SBCEncoder`. It advertises the SBC capabilities and configures the encoder with the parameters negotiated with the sink: blocks, subbands, allocation method and bitpool. The optional second constructor argument limits the bitpool (default 53).
 
 `A2DPEncoderAAC` wraps any `audio_tools::AudioEncoder` that produces AAC-LC (e.g. `AACEncoderFDK`). The second constructor argument is the bitrate that is advertised to the sink, which should match the bitrate you configured in the encoder. If the encoder produces ADTS, the ADTS headers are removed, because the Bluetooth stack adds the LATM framing itself.
+
+The sink can negotiate a lower bitrate than the one you advertise. To apply the negotiated bitrate to your encoder, register a callback with `set_bitrate_callback()`: it is called before the encoder is started.
 
 You provide the audio data as before, via `set_data_callback()`, `set_data_callback_in_frames()` or an Arduino Stream. The PCM data stays 16 bit stereo, so the existing callbacks and the volume control keep working:
 
@@ -89,6 +93,11 @@ A2DPEncoderSBC a2dp_sbc(sbc_encoder);
 AACEncoderFDK aac_encoder;
 A2DPEncoderAAC a2dp_aac(aac_encoder, 192000);
 
+// apply the bitrate negotiated with the sink
+void set_aac_bitrate(uint32_t bitrate) {
+  aac_encoder.setBitrate(bitrate);
+}
+
 int32_t get_data_frames(Frame *frame, int32_t frame_count) {
   // fill the frames with your stereo audio data
   return frame_count;
@@ -96,6 +105,7 @@ int32_t get_data_frames(Frame *frame, int32_t frame_count) {
 
 void setup() {
   aac_encoder.setBitrate(192000);
+  a2dp_aac.set_bitrate_callback(set_aac_bitrate);
   a2dp_source.add_encoder(a2dp_aac);
   a2dp_source.add_encoder(a2dp_sbc);
   a2dp_source.set_data_callback_in_frames(get_data_frames);
@@ -141,6 +151,6 @@ Subclass `A2DPDecoder` (see A2DPDecoder.h) or `A2DPEncoder` (see A2DPEncoder.h) 
 - `build_capability()`: the capabilities that are advertised for the stream endpoint
 - `parse_audio_info()`: determines the sample rate and channels from the negotiated configuration
 - for encoders, also `samples_per_frame()`: used for the packet timestamps
-- for encoders, optionally `max_frames_per_packet()` and `configure()`: applies the negotiated parameters to the encoder
+- for encoders, optionally `max_frames_per_packet()`, `payload_header_size()` (the bytes of the MTU used by the media payload header that the stack adds) and `configure()`: applies the negotiated parameters to the encoder
 
 The Bluetooth stack has to support the codec type as a stream endpoint. Currently ESP-IDF supports SBC and AAC.
