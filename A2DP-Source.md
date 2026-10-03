@@ -5,7 +5,7 @@ This can be used to feed e.g. your Bluetooth Speaker with your audio data.
 
 We can also generate sound and send it e.g. to a Bluetooth Speaker.  
 
-The supported audio codec in ESP32 A2DP is SBC: The API is using PCM data normally formatted as 44.1kHz sampling rate, two-channel 16-bit sample data. 
+The API is using PCM data normally formatted as 44.1kHz sampling rate, two-channel 16-bit sample data. By default this is encoded with the SBC codec that is built into ESP-IDF: AAC is supported with [Custom Codecs](https://github.com/pschatzmann/ESP32-A2DP/wiki/Custom-Codecs).
 
 When you start the BluetoothA2DPSource, you need to pass the Bluetooth name that you want to connect to and a 'call back function' that provides the sound data:
 
