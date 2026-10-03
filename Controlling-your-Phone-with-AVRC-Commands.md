@@ -1,37 +1,30 @@
-## Support for AVRC Commands starting from ESP32 Release 1.0.6
-I have added the following AVRC commmands, that you can use to 'control' your A2DP Source (Mobile Phone) if you are connected and the A2DP source application supports them:
+When the A2DP Sink is connected, you can use AVRC (Audio/Video Remote Control) to 'control' the A2DP Source (e.g. the music app on your phone), as long as the source application supports it.
 
-- play();
-- pause();
-- stop();
-- next();
-- previous();
+## Playback Commands
 
-The following commands are not using AVRC because it is not available in the corresponding IDF release:
+```cpp
+a2dp_sink.play();
+a2dp_sink.pause();
+a2dp_sink.stop();
+a2dp_sink.next();
+a2dp_sink.previous();
+a2dp_sink.fast_forward();
+a2dp_sink.rewind();
+```
 
-- set_volume(int volume)
-- get_volume()
+## Volume
 
-Please note however that a volume change on the phone is indeed changing the volume of the signal played: It is just not visible via an API.
+`set_volume()` and `get_volume()` are based on AVRC: you can change the volume both from the ESP32 __and__ from the phone, and the changes are updated on both devices. You can be notified about volume changes with `set_on_volumechange()`. See also [Volume Control](https://github.com/pschatzmann/ESP32-A2DP/wiki/Volume-Control).
 
-## Support for AVRC Commands starting from ESP32 Release 2.0.0
-
-The Arduino ESP32 Release 2.0.0 (or later) is providing the ESP IDF 4.4 and therefore we have now access to the latest AVRC functionality. This is e.g.  available if you add the development url https://raw.githubusercontent.com/espressif/arduino-esp32/gh-pages/package_esp32_dev_index.json to your Board Manager URLs.
-
-Then the following commands are based on AVRC functionality:
-
-- set_volume()
-- get_volume()
-
-You can change the volume both from the ESP32 __and__ from the Mobile Phone and the changes are dynamically updated on both devices. Please note that this is __only working if the phone supports volume change notification__. Mostly older Android Devices do not support this!
-
-If the phone does not support any volume change notification, the volume managed by the phone and the volume managed by the ESP32 are independent of each other and behave like in release 1.0.6 !
+Please note that this only works if the __phone supports volume change notifications__. Mostly older Android devices do not support this! If the phone does not support them, the volume managed by the phone and the volume managed by the ESP32 are independent of each other: a volume change on the phone still changes the volume of the signal that is played, it is just not visible via the API.
 
 ### Testing if your Phone supports volume change notification
-- Go to the Board Manager and double check that you use ESP32 Release 2.0.0-rc2 (or higher)
 - Set the log level to Verbose
 - Deploy your sketch
-- Change the Volume on your phone: If you see that events are triggered in the log your Phone supports event notification.
+- Change the volume on your phone: if you see that events are triggered in the log, your phone supports volume change notifications.
 
+## Older Arduino ESP32 Cores
 
+With the Arduino ESP32 core 1.0.6 the volume was not synchronized via AVRC: `set_volume()` and `get_volume()` only changed the local volume. This requires Arduino ESP32 core 2.0.0 (ESP-IDF 4.4) or later.
 
+To receive information from the phone (title, artist, playback status), see [Metadata & Notifications](https://github.com/pschatzmann/ESP32-A2DP/wiki/Metadata-and-Notifications).

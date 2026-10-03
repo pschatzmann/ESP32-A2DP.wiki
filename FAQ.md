@@ -1,5 +1,11 @@
-- [The sketch is too big](https://github.com/pschatzmann/ESP32-A2DP/wiki/Program-Memory)
-- [Why is there no example for a web radio](https://github.com/pschatzmann/ESP32-A2DP/wiki/WIFI-and-A2DP-Coexistence)
-- [Does is work with my processor ?](https://github.com/pschatzmann/ESP32-A2DP/wiki/Support-for-esp32-c3%3F)
-- Some feature is not working: [how can I analyze what's going on ](https://github.com/pschatzmann/ESP32-A2DP#logging)?
-- How do I [adapt or extend the functionality](https://github.com/pschatzmann/ESP32-A2DP/wiki/Design-Overview) ?
+- __Does it work with my processor?__ Only the ESP32 variants with Classic Bluetooth: see [Supported Hardware](https://github.com/pschatzmann/ESP32-A2DP/wiki/Supported-Hardware).
+- __The sketch is too big.__ Select a bigger partition scheme: see [Program Memory & Partitions](https://github.com/pschatzmann/ESP32-A2DP/wiki/Program-Memory).
+- __Why is there no example for a web radio?__ WiFi and A2DP can't be used together reliably: see [WiFi and Bluetooth Coexistence](https://github.com/pschatzmann/ESP32-A2DP/wiki/WIFI-and-A2DP-Coexistence).
+- __I don't hear anything / the pins don't match my DAC.__ The default pins of the AudioTools I2S output differ from the legacy API: see [Audio Output & DACs](https://github.com/pschatzmann/ESP32-A2DP/wiki/Audio-Output).
+- __The sound is distorted or has dropouts.__ Check the [Sample Rate](https://github.com/pschatzmann/ESP32-A2DP/wiki/Sample-Rate) and the [Performance Optimizations](https://github.com/pschatzmann/ESP32-A2DP/wiki/A2DP-Sink-Optimizations).
+- __Changing the volume on my phone has no effect on get_volume().__ Your phone might not support volume change notifications: see [AVRC](https://github.com/pschatzmann/ESP32-A2DP/wiki/Controlling-your-Phone-with-AVRC-Commands).
+- __How can I support AAC?__ See [Custom Codecs](https://github.com/pschatzmann/ESP32-A2DP/wiki/Custom-Codecs).
+- __How can I protect my device with a password?__ See [Access Protection](https://github.com/pschatzmann/ESP32-A2DP/wiki/Access-Protection---Authentication).
+- __Some feature is not working: how can I analyze what's going on?__ Activate the [logging](https://github.com/pschatzmann/ESP32-A2DP#logging).
+- __How do I adapt or extend the functionality?__ Read the [Design Overview](https://github.com/pschatzmann/ESP32-A2DP/wiki/Design-Overview).
+- __I found a bug.__ Please read [Reporting Bugs](https://github.com/pschatzmann/ESP32-A2DP/wiki/Reporting-Bugs) first.

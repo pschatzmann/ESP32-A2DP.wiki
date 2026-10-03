@@ -1,6 +1,4 @@
-Different Arduino/IDF versions are using up a different amount of __RAM__ and __PROGMEM__. The more recent the version the more is needed.
-
-If the sketch does not fit into the available PROGMEM you need to correct the __Partition Scheme__ setting (that can be found in the Tools menu): I recommend to use Huge APP! 
+Different Arduino/IDF versions are using up a different amount of __RAM__ and __PROGMEM__. The more recent the version the more is needed. If the sketch does not fit into the available PROGMEM, see [Program Memory & Partitions](https://github.com/pschatzmann/ESP32-A2DP/wiki/Program-Memory).
 
 With the latest change Espressif is also recommending to use a __separate ringbuffer and task__ to manage the output. This option is using additional RAM so I decide to make this optional. 
 
@@ -47,6 +45,8 @@ I2S is also providing a buffer that is defined with the help of the buffer size 
 
 
 ### Legacy I2S
+
+See the [Legacy I2S API](https://github.com/pschatzmann/ESP32-A2DP/wiki/Legacy-I2S-API) (Arduino ESP32 core 2.0.x only).
 
 ```C++
     BluetoothA2DPSink a2dp_sink;
