@@ -8,6 +8,7 @@
 - [Optimizations](https://github.com/pschatzmann/ESP32-A2DP/wiki/A2DP-Sink-Optimizations)
 - [WIFI and Bluetooth Coexistence](https://github.com/pschatzmann/ESP32-A2DP/wiki/WIFI-and-A2DP-Coexistence)
 - [Volume Control](https://github.com/pschatzmann/ESP32-A2DP/wiki/Volume-Control)
+- [Custom Codecs: AAC and Custom Decoders/Encoders](https://github.com/pschatzmann/ESP32-A2DP/wiki/Custom-Codecs)
 - [Controlling your Phone with AVRC commands](https://github.com/pschatzmann/ESP32-A2DP/wiki/Controlling-your-Phone-with-AVRC-Commands)
 - [Access Protection/Authentication](https://github.com/pschatzmann/ESP32-A2DP/wiki/Access-Protection---Authentication)
 - [Working with PlatformIO](https://github.com/pschatzmann/ESP32-A2DP/wiki/PlatformIO)
